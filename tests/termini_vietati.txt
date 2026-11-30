@@ -1,0 +1,40 @@
+# Termini vietati nella documentazione XEI: un'espressione regolare per riga, maiuscole e minuscole
+# non contano. Regola completa in regole/riferimenti-esterni.md. Aggiungere qui ogni programma non XEI
+# che si scopre citato nei sorgenti (programmi di partenza, vecchi add-on, loro tabelle e campi).
+
+# Programmi di partenza noti, loro tabelle e campi
+VBO\d*
+Gestione Provvigioni
+\bVO_\w+
+U_VOPR\w*
+Time ?Up
+U_SYNW\w*
+SboExchangeUpdater
+Var-One
+
+# Programmi di etichette e stampa di altri produttori (il manuale descrive i comandi e i report, non i programmi)
+BarTender
+NiceLabel
+ZebraDesigner
+Loftware
+SYNW\w*
+
+# Migrazioni e importazioni da programmi precedenti (it, en, fr, de, es, tr)
+migraz\w*
+\bmigrat\w*
+\bmigrer\b
+\bmigr(?:ación|acion)\w*
+\bmigrar\b
+taşıma
+programma precedente
+vecchio (?:programma|configuratore|add-on|addon|gestionale)
+previous (?:program|add-on)
+old (?:program|configurator|add-on)
+
+# Riferimenti al passato nella documentazione pubblica (solo frasi sicure; il resto si controlla a mano)
+non serve più
+versione precedente
+versioni precedenti
+dalla versione \d
+\bdalla \d+\.\d+
+SynWarehouse

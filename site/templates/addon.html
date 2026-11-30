@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% from "_acquisto.html" import pulsante_acquisto, pulsante_informazioni with context %}
+{% block titolo %}{{ addon.titolo }}{% endblock %}
+{% block contenuto %}
+{% if not addon.tradotto %}<p class="avviso">{{ t.avviso_traduzione }}</p>{% endif %}
+<h1>{{ addon.titolo }}{% if addon.spento_sul_sito %} <span class="etichetta-spento">Spento sul sito pubblico</span>{% endif %}</h1>
+<p class="sommario">{{ addon.sommario }}</p>
+{% if not addon.su_richiesta %}
+<dl class="dati">
+  <dt>{{ t.addon_versione }}</dt><dd>{{ addon.versione }}</dd>
+  <dt>{{ t.addon_rilascio }}</dt><dd>{{ addon.data_rilascio }}</dd>
+  <dt>{{ t.addon_lingue_programma }}</dt><dd>{{ addon.lingue_programma | join(", ") | upper }}</dd>
+</dl>
+{% endif %}
+<div class="testo">{{ addon.descrizione_html | safe }}</div>
+<p class="azioni">
+  {% if addon.su_richiesta %}
+  {{ pulsante_informazioni(addon) }}
+  {% else %}
+  {% if config.get("solo_richieste") %}
+  <a class="pulsante" href="{{ link_prova(addon) }}" data-azione="richiesta">{{ t.addon_scarica }}</a>
+  {% else %}
+  <a class="pulsante" href="{{ url_base }}/{{ lingua }}/download.html#{{ addon.id }}">{{ t.addon_scarica }}</a>
+  {% endif %}
+  {{ pulsante_acquisto(addon) }}
+  {% endif %}
+</p>
+{% if config.servizio_prove and not addon.su_richiesta %}
+{# Modulo della prova: un normale modulo HTML (funziona senza JavaScript), inviato al servizio delle prove. Nessuno
+   script o servizio di altri siti; il campo sito_web è la trappola per i programmi automatici. #}
+<section class="modulo-prova" id="prova">
+  {% if config.get("solo_richieste") %}
+  <h2>{{ t.richieste_modulo_titolo }}</h2>
+  <p class="avviso-richieste-testo"><strong>{{ t.richieste_avviso }}</strong> {{ t.richieste_avviso_nuovi }}</p>
+  <p>{{ t.richieste_modulo_intro }}</p>
+  {% else %}
+  <h2>{{ t.modulo_titolo }}</h2>
+  <p>{{ testo('modulo_intro') }}</p>
+  {% endif %}
+  <form id="modulo-prova" method="post" action="{{ config.servizio_prove }}" accept-charset="utf-8">
+    <input type="hidden" name="prodotto" value="{{ addon.pacchetto }}">
+    <input type="hidden" name="lingua" value="{{ lingua }}">
+    <label>{{ t.modulo_nome }} <input type="text" name="nome" maxlength="100" autocomplete="name" required></label>
+    <label>{{ t.modulo_azienda }} <input type="text" name="azienda" maxlength="150" autocomplete="organization" required></label>
+    <label>{{ t.modulo_partita_iva }} <input type="text" name="partitaIva" maxlength="30" required></label>
+    <label>{{ t.modulo_paese }}
+      <select name="paese" required>
+        <option value="" disabled selected>{{ t.modulo_scegli_paese }}</option>
+        {% for paese in t.modulo_paesi %}<option value="{{ paese }}">{{ paese }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>{{ t.modulo_email }} <input type="email" name="email" maxlength="254" autocomplete="email" required>
+      <small>{{ t.richieste_email_aiuto if config.get("solo_richieste") else t.modulo_email_aiuto }}</small></label>
+    {% if addon.prova_dal_programma %}
+    {# solo richieste: chi visita il sito non ha il programma, quindi il codice è facoltativo #}
+    <label>{{ t.modulo_codice }} <input type="text" name="codiceSocieta" id="codiceSocieta" maxlength="14"{% if not config.get("solo_richieste") %} required{% endif %}
+      pattern="[0-9A-Za-z]{4}-[0-9A-Za-z]{4}-[0-9A-Za-z]{4}" autocomplete="off">
+      <small>{{ t.richieste_codice_aiuto if config.get("solo_richieste") else t.modulo_codice_aiuto }}</small></label>
+    {% endif %}
+    <div class="trappola" aria-hidden="true"><label>Web <input type="text" name="sito_web" tabindex="-1" autocomplete="off"></label></div>
+    <label class="spunta"><input type="checkbox" name="informativa" value="si" required>
+      <span><a href="{{ url_base }}/{{ lingua }}/privacy.html">{{ t.modulo_informativa }}</a></span></label>
+    <p class="azioni"><button type="submit" class="pulsante">{{ t.modulo_invia }}</button></p>
+  </form>
+</section>
+<script src="{{ url_base }}/static/js/richiedi-prova.js"></script>
+{% endif %}
+{% include "_condizioni.html" %}
+{% include "_avviso_richieste.html" %}
+<script src="{{ url_base }}/static/js/sito.js" defer></script>
+{% endblock %}

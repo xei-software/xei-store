@@ -1,0 +1,66 @@
+# Add-on pubblicati sul sito.
+# Regola di Ivan: si pubblica solo con il pacchetto XEICore definito (xeicore, controllato con il progetto dell'add-on)
+# e con il consenso dei DUE coordinatori (date in ok_coordinatore_xei e ok_coordinatore_documentazione).
+# Servono le licenze offline: XEICore 1.1.1 o successiva.
+# I dati del pacchetto vengono dalla Release "tag_origine" del repository "origine"; al push di questo file su main
+# il workflow release.yml copia il file, identico, nella Release pubblica "tag_pubblico" (vedi strumenti/copia_release.py).
+- id: item-generator
+  pacchetto: XEI.ItemGenerator
+  versione: 1.6.2
+  data_rilascio: '2026-11-30'
+  origine: xei-software/xei-itemgenerator
+  tag_origine: v1.6.2
+  xeicore: 1.3.1
+  ok_coordinatore_xei: '2026-11-30'
+  ok_coordinatore_documentazione: '2026-11-30'
+  tag_pubblico: item-generator-v1.6.2
+  file: XEI.ItemGenerator.zip
+  dimensione: 770050
+  sha256: 89e39b70b3a71fb73aa1db3c9083b5f6a3facb7b4060344d5689bdf2dffc2b9f
+  lingue_programma: [it, en, de, fr, es, tr]
+
+- id: commission-management
+  pacchetto: XEI.CommissionManagement
+  versione: 1.2.0
+  data_rilascio: '2026-11-30'
+  origine: xei-software/xei-commissionmanagement
+  tag_origine: v1.2.0
+  xeicore: 1.3.1
+  ok_coordinatore_xei: '2026-11-30'
+  ok_coordinatore_documentazione: '2026-11-30'
+  tag_pubblico: commission-management-v1.2.0
+  file: XEI.CommissionManagement.zip
+  dimensione: 810672
+  sha256: 307255142ea7cc2138fa119688a05e8bb4bddeea929c66851d3f9d2c5069bfc5
+  lingue_programma: [it, en, de, fr, es, tr]
+
+- id: rate-updater
+  pacchetto: XEI.RateUpdater
+  versione: 1.0.1
+  data_rilascio: '2026-11-30'
+  origine: xei-software/xei-rateupdater
+  tag_origine: v1.0.1
+  tipo: app
+  framework: 0.8.13
+  ok_coordinatore_xei: '2026-11-30'
+  ok_coordinatore_documentazione: '2026-11-30'
+  tag_pubblico: rate-updater-v1.0.1
+  file: XEI.RateUpdater.zip
+  dimensione: 79423941
+  sha256: 94d4987cb3f442dc360bdaae7b37f697bf523ed7e1597f23334880894b4ce611
+  lingue_programma: [it, en, de, fr, es, tr]
+
+- id: conto-lavoro
+  pacchetto: XEI.ContoLavoro
+  versione: 1.3.0
+  data_rilascio: '2026-11-30'
+  origine: xei-software/xei-contolavoro
+  tag_origine: v1.3.0
+  xeicore: 1.3.1
+  ok_coordinatore_xei: '2026-11-30'
+  ok_coordinatore_documentazione: '2026-11-30'
+  tag_pubblico: conto-lavoro-v1.3.0
+  file: XEI.ContoLavoro.zip
+  dimensione: 863320
+  sha256: eee5a37a5ddf15eb9f88a04caf4a9ce76fbc1ca0afb3efc7f7c12f9abd38f37d
+  lingue_programma: [it, en, de, fr, es, tr]

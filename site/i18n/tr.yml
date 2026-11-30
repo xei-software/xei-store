@@ -1,0 +1,115 @@
+nome_lingua: Türkçe
+lingua_scegli: Dil
+menu_sito_principale: "← xeisrl.com'a dön"
+menu_home: Ana sayfa
+menu_download: İndirmeler
+menu_privacy: Gizlilik
+home_titolo: XEI yazılım çözümleri
+home_intro: XEI tarafından geliştirilen, kullanıma hazır yazılım çözümleri. Her uygulama {giorni} gün boyunca ücretsiz denenebilir.
+home_addon_titolo: Yazılım çözümleri
+scheda_scopri: Daha fazla bilgi
+addon_versione: Sürüm
+addon_rilascio: Yayın tarihi
+addon_lingue_programma: Program dilleri
+addon_scarica: Ücretsiz indir
+download_titolo: İndirmeler
+download_intro: Uygulamaları indirin ve {giorni} gün boyunca ücretsiz deneyin.
+download_come_titolo: Deneme nasıl çalışır
+download_passo1: «Ücretsiz indir» düğmesine basın ve formu doldurun.
+download_passo2: E-posta ile {giorni} gün geçerli bir deneme kodu alırsınız.
+download_passo3: "Programı kurun."
+download_passo4: "Deneme kodunu programın Lisans menüsüne girin."
+download_dimensione: Boyut
+download_nota_licenza: 'Geçerli bir lisans kodu olmadan uygulama başlamaz. Lisans satın almak için «Satın al» düğmesine basın veya şu adrese yazın:'
+email_oggetto_prova: Deneme talebi
+email_corpo_prova: |
+  Merhaba,
+  {addon} uygulamasını {giorni} gün denemek istiyorum.
+
+  Şirket:
+  Vergi numarası:
+  Ad soyad:
+  Ülke:
+
+  Teşekkürler
+privacy_titolo: Gizlilik politikası
+privacy_in_preparazione: Gizlilik politikası hazırlanıyor.
+avviso_traduzione: Bu metin henüz sizin dilinizde mevcut değil ve İtalyanca gösteriliyor.
+piede_contatti: İletişim
+download_scarica_gratis: Ücretsiz indir
+download_acquista: Satın al
+email_oggetto_acquisto: Satın alma talebi
+email_corpo_acquisto: |
+  Merhaba,
+  {addon} için lisans satın almak istiyorum.
+
+  Şirket:
+  Vergi numarası:
+  Ad soyad:
+  Ülke:
+
+  Teşekkürler
+richiedi_informazioni: Bilgi iste
+email_oggetto_informazioni: "Bilgi talebi"
+email_corpo_informazioni: |
+  Merhaba,
+  {addon} hakkında bilgi almak istiyorum.
+
+  Şirket:
+  Vergi numarası:
+  Ad soyad:
+  Ülke:
+  Telefon:
+
+  Teşekkürler
+anteprima_apri: Ekran görüntülerini gör
+anteprima_alt: 'Ekran görüntüsü:'
+anteprima_precedente: Önceki ekran görüntüsü
+anteprima_successiva: Sonraki ekran görüntüsü
+chiudi: Kapat
+condizioni_sintesi: 'Yazılım hatalar içerebilir ve arızalara, veri kaybına veya başka zararlara yol açabilir: önce verilerin bir kopyasıyla bir test ortamında denenmelidir. Yasanın izin verdiği ölçüde XEI S.r.l., kullanımından doğan zararlardan sorumlu değildir.'
+condizioni_leggi: Kullanım koşullarının tamamını okuyun
+condizioni_accetto: 'Kullanım koşullarını okudum ve kabul ediyorum; tam bir yedek aldıktan sonra yazılımı gerçek verilerle kullanmadan önce bir test ortamında deneyeceğimi onaylıyorum.'
+condizioni_approvo: 'İtalyan Medeni Kanunu''nun 1341 ve 1342. maddeleri uyarınca, kullanım koşullarının 3. (lisans ve sınırlamalar), 4.6 (lisansın iptali), 5. (müşterinin yükümlülükleri: test ve yedekleme), 6. (garanti dışlama, sorumluluğun sınırlandırılması ve tazmin), 7.1 (fesih) ve 7.5 (uygulanacak hukuk ve yetkili mahkeme) maddelerini özellikle onaylıyorum.'
+condizioni_nota: 'Koşullar her zaman sitenin Kullanım koşulları sayfasında bulunur: bir kopyasını saklayın.'
+condizioni_annulla: İptal
+condizioni_continua: Devam
+download_app_installazione: 'Windows programı: zip içindeki klasörü çıkarın ve {programma} programını başlatın. Microsoft Edge WebView2 Runtime gereklidir.'
+richiedi_prova_titolo: Ücretsiz deneme talep et
+richiedi_prova_intro: 'Bilgileri kontrol edin ve formla devam edin: deneme kodu e-postayla gelir ve yalnızca bu şirket için geçerlidir.'
+richiedi_prova_prodotto: Uygulama
+richiedi_prova_codice: Şirket kodu
+richiedi_prova_continua: Formu doldur
+richiedi_prova_senza_dati: Denemeyi talep etmek için uygulamayı kurun ve uygulamanın Lisans menüsündeki Deneme talep et düğmesini kullanın.
+prova_dal_programma: Uygulamayı kurun ve denemeyi Lisans › Deneme talep et menüsünden talep edin.
+modulo_titolo: Ücretsiz deneme talep et
+modulo_intro: Formu doldurun; uygulamayı {giorni} gün ücretsiz denemek için gereken kodu e-posta ile alın.
+modulo_nome: Ad ve soyad
+modulo_azienda: Şirket
+modulo_partita_iva: Vergi numarası
+modulo_paese: Ülke
+modulo_scegli_paese: Ülkeyi seçin…
+modulo_paesi: [İtalya, İsviçre, Almanya, Avusturya, Fransa, İspanya, Türkiye, Birleşik Krallık, Amerika Birleşik Devletleri, Diğer]
+modulo_email: E-posta
+modulo_email_aiuto: Deneme kodu bu adrese gönderilir.
+modulo_codice: Şirket kodu
+modulo_codice_aiuto: Uygulamanın Lisans menüsünde bulabilirsiniz (ör. 7K3F-9QPA-2MXB).
+modulo_informativa: Gizlilik politikasını okudum.
+modulo_invia: Talebi gönder
+ricevuta_titolo: Talep alındı
+ricevuta_testo: Teşekkürler! Birkaç dakika içinde {email} adresinden bir e-posta alacaksınız. Bulamazsanız istenmeyen e-posta klasörünü de kontrol edin.
+ricevuta_scarica: "Uygulamayı indir"
+non_valida_titolo: Geçersiz talep
+non_valida_testo: Bazı bilgiler eksik veya geçersiz. Forma dönün, alanları kontrol edin ve talebi yeniden gönderin.
+non_valida_torna: Forma dön
+manutenzione_titolo: "{giorno} {mese} {anno}'da tekrar bekleriz"
+mesi: [Ocak, Şubat, Mart, Nisan, Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim, Kasım, Aralık]
+# solo richieste fino al pagamento online (decisione di Ivan del 30/11/2026)
+richieste_avviso: "20 Aralık 2026'dan itibaren çevrimiçi ödeme kullanılabilir olacak: 30 günlük deneme sürümünü indirebilecek veya yayımlanan tüm ürünleri kendiniz satın alabileceksiniz."
+richieste_avviso_nuovi: "Ayrıca indirebileceğiniz yeni ürünler de bulacaksınız!"
+richieste_modulo_titolo: "Talebinizi gönderin"
+richieste_modulo_intro: "Formu şirketinizin bilgileriyle doldurun: size e-posta ile yanıt vereceğiz."
+richieste_email_aiuto: "Bu adrese yanıt vereceğiz."
+richieste_ricevuta: "Teşekkürler! Talebinizi aldık: belirttiğiniz e-posta adresine yanıt vereceğiz."
+richieste_codice_aiuto: "İsteğe bağlı: Uygulamayı zaten kurduysanız Lisans menüsünde bulabilirsiniz (ör. 7K3F-9QPA-2MXB)."
+download_guida_inviata: "Kurulum kılavuzunu biz göndeririz."

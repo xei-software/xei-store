@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+_site/
+anteprima/
+pacchetti/
+# documentazione ufficiale dei programmi: solo nell'anteprima, mai nel repository pubblico (decisione di Ivan del
+# 30/11/2026); la importa il workflow dell'anteprima da xei-model-docs
+site/documentazione/
+site/content/_img/
+site/content/_file/
+site/content/*/manuali/
+site/content/*/note/
+*.pdf

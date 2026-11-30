@@ -1,0 +1,115 @@
+nome_lingua: Français
+lingua_scegli: Langue
+menu_sito_principale: "← Retour à xeisrl.com"
+menu_home: Accueil
+menu_download: Téléchargements
+menu_privacy: Confidentialité
+home_titolo: Solutions logicielles XEI
+home_intro: Solutions logicielles prêtes à l'emploi développées par XEI. Chaque application peut être essayée gratuitement pendant {giorni} jours.
+home_addon_titolo: Les solutions logicielles
+scheda_scopri: En savoir plus
+addon_versione: Version
+addon_rilascio: Publié le
+addon_lingue_programma: Langues du programme
+addon_scarica: Télécharger gratuitement
+download_titolo: Téléchargements
+download_intro: Téléchargez les applications et essayez-les gratuitement pendant {giorni} jours.
+download_come_titolo: Comment fonctionne l'essai
+download_passo1: Cliquez sur « Télécharger gratuitement » et remplissez le formulaire.
+download_passo2: Vous recevez par e-mail un code d'essai valable {giorni} jours.
+download_passo3: "Installez le programme."
+download_passo4: "Saisissez le code d'essai dans le menu Licence du programme."
+download_dimensione: Taille
+download_nota_licenza: L'application ne démarre pas sans un code de licence valide. Pour acheter une licence, cliquez sur « Acheter » ou écrivez à
+email_oggetto_prova: Demande d'essai
+email_corpo_prova: |
+  Bonjour,
+  je souhaite essayer {addon} pendant {giorni} jours.
+
+  Société :
+  Numéro de TVA :
+  Nom et prénom :
+  Pays :
+
+  Merci
+privacy_titolo: Politique de confidentialité
+privacy_in_preparazione: La politique de confidentialité est en préparation.
+avviso_traduzione: Ce texte n'est pas encore disponible dans votre langue et s'affiche en italien.
+piede_contatti: Contact
+download_scarica_gratis: Télécharger gratuitement
+download_acquista: Acheter
+email_oggetto_acquisto: Demande d'achat
+email_corpo_acquisto: |
+  Bonjour,
+  je souhaite acheter une licence de {addon}.
+
+  Société :
+  Numéro de TVA :
+  Nom et prénom :
+  Pays :
+
+  Merci
+richiedi_informazioni: Demander des informations
+email_oggetto_informazioni: "Demande d'informations"
+email_corpo_informazioni: |
+  Bonjour,
+  je souhaite recevoir des informations sur {addon}.
+
+  Société :
+  Numéro de TVA :
+  Nom et prénom :
+  Pays :
+  Téléphone :
+
+  Merci
+anteprima_apri: Voir les captures d'écran
+anteprima_alt: Capture d'écran de
+anteprima_precedente: Capture précédente
+anteprima_successiva: Capture suivante
+chiudi: Fermer
+condizioni_sintesi: 'Le logiciel peut contenir des erreurs et provoquer des dysfonctionnements, des pertes de données ou d''autres dommages : il doit d''abord être essayé dans un environnement de test, avec une copie des données. Dans les limites permises par la loi, XEI S.r.l. n''est pas responsable des dommages découlant de son utilisation.'
+condizioni_leggi: Lire les conditions d'utilisation complètes
+condizioni_accetto: 'J''ai lu et j''accepte les conditions d''utilisation et je confirme que, après avoir fait une sauvegarde complète, j''essaierai le logiciel dans un environnement de test avant de l''utiliser avec des données réelles.'
+condizioni_approvo: 'Conformément aux articles 1341 et 1342 du Code civil italien, j''approuve expressément les articles 3 (licence et limites), 4.6 (révocation de la licence), 5 (obligations du client : test et sauvegarde), 6 (exclusion de garantie, limitation de responsabilité et garantie contre les recours), 7.1 (résiliation) et 7.5 (droit applicable et tribunal compétent) des conditions d''utilisation.'
+condizioni_nota: 'Les conditions sont toujours disponibles sur la page Conditions d''utilisation du site : conservez-en une copie.'
+condizioni_annulla: Annuler
+condizioni_continua: Continuer
+download_app_installazione: 'Programme Windows : extrayez le dossier du zip et lancez {programma}. Microsoft Edge WebView2 Runtime est requis.'
+richiedi_prova_titolo: Demander l'essai gratuit
+richiedi_prova_intro: 'Vérifiez les données et continuez avec le formulaire : le code d''essai arrive par e-mail et n''est valable que pour cette société.'
+richiedi_prova_prodotto: Application
+richiedi_prova_codice: Code de la société
+richiedi_prova_continua: Remplir le formulaire
+richiedi_prova_senza_dati: Pour demander l'essai, installez l'application et utilisez le bouton Demander un essai du menu Licence de l'application.
+prova_dal_programma: Installez l'application et demandez l'essai depuis le menu Licence › Demander un essai.
+modulo_titolo: Demander l'essai gratuit
+modulo_intro: Remplissez le formulaire et recevez par e-mail le code pour essayer l'application gratuitement pendant {giorni} jours.
+modulo_nome: Nom et prénom
+modulo_azienda: Société
+modulo_partita_iva: Numéro de TVA
+modulo_paese: Pays
+modulo_scegli_paese: Choisissez le pays…
+modulo_paesi: [Italie, Suisse, Allemagne, Autriche, France, Espagne, Turquie, Royaume-Uni, États-Unis, Autre]
+modulo_email: E-mail
+modulo_email_aiuto: Le code d'essai est envoyé à cette adresse.
+modulo_codice: Code de la société
+modulo_codice_aiuto: Vous le trouvez dans le menu Licence de l'application (ex. 7K3F-9QPA-2MXB).
+modulo_informativa: J'ai lu la politique de confidentialité.
+modulo_invia: Envoyer la demande
+ricevuta_titolo: Demande reçue
+ricevuta_testo: Merci ! Dans quelques minutes, vous recevrez un e-mail de {email}. Si vous ne le trouvez pas, vérifiez aussi vos courriers indésirables.
+ricevuta_scarica: "Télécharger l'application"
+non_valida_titolo: Demande non valide
+non_valida_testo: Certaines données manquent ou ne sont pas valides. Revenez au formulaire, vérifiez les champs et envoyez à nouveau la demande.
+non_valida_torna: Retour au formulaire
+manutenzione_titolo: "Revenez nous voir le {giorno} {mese} {anno}"
+mesi: [janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
+# solo richieste fino al pagamento online (decisione di Ivan del 30/11/2026)
+richieste_avviso: "À partir du 20 décembre 2026, le paiement en ligne sera disponible : vous pourrez télécharger l'essai de 30 jours ou acheter en toute autonomie tous les produits publiés."
+richieste_avviso_nuovi: "Vous trouverez aussi de nouveaux produits à télécharger !"
+richieste_modulo_titolo: "Envoyez votre demande"
+richieste_modulo_intro: "Remplissez le formulaire avec les données de votre société : nous vous répondrons par e-mail."
+richieste_email_aiuto: "Nous vous répondrons à cette adresse."
+richieste_ricevuta: "Merci ! Nous avons bien reçu votre demande : nous vous répondrons à l'adresse e-mail indiquée."
+richieste_codice_aiuto: "Facultatif : si vous avez déjà installé l'application, vous le trouvez dans son menu Licence (ex. 7K3F-9QPA-2MXB)."
+download_guida_inviata: "Le guide d'installation, nous vous l'envoyons."

@@ -1,0 +1,14 @@
+{# Solo richieste (decisione di Ivan del 30/11/2026): «Scarica gratis» mostra questo avviso, poi porta al modulo
+   (sito.js). Senza JavaScript il pulsante porta direttamente al modulo, che ripete l'avviso. #}
+{% if config.get("solo_richieste") %}
+<dialog class="avviso-richieste" aria-labelledby="avviso-richieste-testo">
+  <form method="dialog">
+    <p id="avviso-richieste-testo"><strong>{{ t.richieste_avviso }}</strong></p>
+    <p>{{ t.richieste_avviso_nuovi }}</p>
+    <p class="azioni">
+      <button type="button" class="pulsante secondario" value="chiudi">{{ t.chiudi }}</button>
+      <button type="button" class="pulsante" value="continua">{{ t.richiedi_prova_continua }}</button>
+    </p>
+  </form>
+</dialog>
+{% endif %}

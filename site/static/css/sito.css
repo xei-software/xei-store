@@ -1,0 +1,225 @@
+/* Stile del sito degli add-on XEI.
+   Colori ufficiali (xei-model-docs, loghi/README.md): grigio XEI #686A6F, azzurro XEI #009FE3.
+   Per link e pulsanti su fondo chiaro si usa un azzurro più scuro (#0077AA): con #009FE3 il testo bianco
+   non avrebbe abbastanza contrasto. */
+:root {
+  --sfondo: #ffffff;
+  --sfondo-tenue: #f4f6f8;
+  --testo: #26282c;
+  --testo-tenue: #686a6f;
+  --azzurro: #009fe3;
+  --primario: #0077aa;
+  --primario-testo: #ffffff;
+  --bordo: #dfe1e4;
+  --avviso: #e6f6fd;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sfondo: #16181b;
+    --sfondo-tenue: #1f2226;
+    --testo: #e8e9eb;
+    --testo-tenue: #a9abb0;
+    --primario: #33b5ea;
+    --primario-testo: #0b1320;
+    --bordo: #33363b;
+    --avviso: #10303d;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--testo);
+  background: var(--sfondo);
+}
+a { color: var(--primario); }
+.contenitore { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+main.contenitore { padding-top: 32px; padding-bottom: 48px; }
+
+.testata { border-bottom: 1px solid var(--bordo); background: var(--sfondo-tenue); }
+.testata-riga { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding-top: 12px; padding-bottom: 12px; }
+.testata { border-bottom: 3px solid var(--azzurro); }
+.marchio { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 1.15rem; text-decoration: none; }
+.marchio img { height: 40px; width: auto; }
+.marchio span { color: var(--testo-tenue); }
+/* il logo è grigio su trasparente: in modalità scura gli serve un fondo chiaro */
+@media (prefers-color-scheme: dark) {
+  .marchio img { background: #ffffff; border-radius: 6px; padding: 3px 6px; }
+}
+.testo h1, .testo h2 { line-height: 1.25; }
+.presentazione .testo h1 { font-size: 2rem; margin-top: 0; }
+.menu { display: flex; flex-wrap: wrap; gap: 16px; flex: 1; }
+.menu a { text-decoration: none; color: var(--testo); }
+.menu a:hover { color: var(--primario); }
+.lingue { position: relative; }
+.lingue summary { cursor: pointer; color: var(--testo-tenue); }
+.lingue ul {
+  position: absolute; right: 0; z-index: 1; margin: 4px 0 0; padding: 8px 0; list-style: none;
+  background: var(--sfondo); border: 1px solid var(--bordo); border-radius: 8px; min-width: 140px;
+}
+.lingue li a { display: block; padding: 4px 16px; text-decoration: none; }
+.lingue a[aria-current] { font-weight: 700; }
+
+.presentazione { padding: 24px 0 8px; }
+.presentazione h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; }
+
+.griglia { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.scheda { border: 1px solid var(--bordo); border-radius: 10px; padding: 20px; background: var(--sfondo-tenue); }
+.scheda h3, .scheda h2 { margin-top: 0; }
+.scheda.download { margin: 24px 0; }
+.versione { font-size: 0.9rem; font-weight: 400; color: var(--testo-tenue); }
+.dettaglio, .sommario, .nota { color: var(--testo-tenue); }
+
+.dati { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; }
+.dati dt { color: var(--testo-tenue); }
+.dati dd { margin: 0; overflow-wrap: anywhere; }
+code { font-size: 0.85rem; }
+
+.azioni { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.pulsante {
+  display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600;
+  background: var(--primario); color: var(--primario-testo); border: 1px solid var(--primario);
+}
+.pulsante.secondario { background: transparent; color: var(--primario); }
+/* i <button> con l'aspetto dei link .pulsante (stesso carattere e stessa dimensione) */
+button.pulsante { font: inherit; font-weight: 600; cursor: pointer; }
+
+.avviso { background: var(--avviso); padding: 10px 14px; border-radius: 8px; }
+.passi ol { padding-left: 20px; }
+.elenco { padding-left: 20px; }
+.testo img { max-width: 100%; height: auto; }
+.testo table { border-collapse: collapse; display: block; overflow-x: auto; }
+.testo th, .testo td { border: 1px solid var(--bordo); padding: 6px 10px; }
+
+.piede { border-top: 1px solid var(--bordo); color: var(--testo-tenue); font-size: 0.9rem; }
+.piede-riga { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+.scelta-lingua { text-align: center; }
+.scelta-lingua .elenco { list-style: none; padding: 0; }
+.testo thead th:empty { padding: 0; border: none; }
+
+/* Pannello di download: sfondo notte del marchio XEI (logo su fondo scuro), bordi arrotondati, azzurro XEI.
+   Le schermate di anteprima stanno a destra, senza cornice; un clic apre la galleria (static/js/sito.js). */
+.scheda.download {
+  display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center;
+  margin: 28px 0; padding: 28px; border: 1px solid rgba(0, 159, 227, 0.35); border-radius: 20px;
+  color: #e8eef3;
+  background: radial-gradient(120% 140% at 25% 110%, rgba(0, 49, 79, 0.85) 0%, rgba(0, 23, 38, 0.85) 45%,
+              rgba(0, 10, 17, 0.9) 100%);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+@media (min-width: 760px) {
+  .scheda.download { grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr); }
+}
+.scheda.download h2 { color: #ffffff; font-size: 1.4rem; line-height: 1.3; }
+.scheda.download .versione { color: #9fb4c2; }
+.scheda.download .dati dt { color: #8fa3b0; }
+.scheda.download a:not(.pulsante) { color: #4cc3f5; }
+.scheda.download .guida { margin-bottom: 0; }
+
+.anteprima { display: block; position: relative; text-decoration: none; cursor: zoom-in; }
+.anteprima img { display: block; width: 100%; height: auto; max-height: 260px; object-fit: cover; object-position: top left;
+  border-radius: 8px; transition: transform 0.2s; }
+.anteprima:hover img { transform: scale(1.02); }
+.scheda.download .anteprima-etichetta {
+  display: inline-block; margin-top: 10px; color: #4cc3f5; font-size: 0.9rem;
+}
+
+/* Finestre (galleria e condizioni d'uso) */
+dialog { border: none; border-radius: 16px; padding: 0; color: var(--testo); background: var(--sfondo); }
+dialog::backdrop { background: rgba(0, 6, 10, 0.8); }
+.galleria { max-width: 96vw; max-height: 96vh; background: #000a11; color: #e8eef3; padding: 48px 56px 16px; }
+.galleria img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; border-radius: 6px; }
+.galleria button {
+  position: absolute; border: none; background: transparent; color: #ffffff; font-size: 2.2rem; line-height: 1;
+  cursor: pointer; padding: 8px 12px;
+}
+.galleria button:hover { color: #009fe3; }
+.galleria-chiudi { top: 4px; right: 8px; }
+.galleria-precedente { left: 8px; top: 50%; transform: translateY(-50%); }
+.galleria-successiva { right: 8px; top: 50%; transform: translateY(-50%); }
+.galleria-conteggio { text-align: center; margin: 10px 0 0; color: #9fb4c2; font-size: 0.9rem; }
+
+.avviso-richieste { max-width: 560px; width: calc(100% - 32px); border-top: 4px solid var(--azzurro); }
+.avviso-richieste form { padding: 24px 28px; }
+.avviso-richieste .pulsante { cursor: pointer; font: inherit; font-weight: 600; }
+.avviso-richieste-testo { border-left: 4px solid var(--azzurro); padding-left: 12px; }
+.condizioni { max-width: 640px; width: calc(100% - 32px); border-top: 4px solid var(--azzurro); }
+.condizioni form { padding: 24px 28px; }
+.condizioni h2 { margin-top: 0; }
+.spunta { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0; cursor: pointer; }
+.spunta input { margin-top: 5px; width: 18px; height: 18px; flex: none; accent-color: var(--primario); }
+.condizioni .pulsante { cursor: pointer; font: inherit; font-weight: 600; }
+.condizioni .pulsante:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Tutte le pagine (classe pagina-scura sul body) su sfondo notte, come la home di xeisrl.com: nero (#000203) con un alone blu in basso al centro
+   e aloni più tenui in alto a sinistra, a destra e in basso a sinistra.
+   Intestazione nera; contenuto, piede e finestra delle condizioni usano i colori per fondo scuro. */
+body.pagina-scura {
+  background:
+    radial-gradient(ellipse 32% 26% at 50% 74%, rgba(0, 38, 62, 0.8), transparent 75%),
+    radial-gradient(ellipse 14% 16% at 17% 27%, rgba(0, 20, 36, 0.6), transparent 75%),
+    radial-gradient(ellipse 28% 32% at 86% 60%, rgba(4, 22, 34, 0.5), transparent 75%),
+    radial-gradient(ellipse 55% 35% at 25% 88%, rgba(2, 16, 22, 0.6), transparent 75%),
+    #000203;
+  background-attachment: fixed;
+}
+.pagina-scura main, .pagina-scura .piede {
+  --sfondo: #06131c;
+  --sfondo-tenue: rgba(0, 32, 54, 0.45);
+  --testo: #e8eef3;
+  --testo-tenue: #9fb4c2;
+  --primario: #4cc3f5;
+  --primario-testo: #001726;
+  --bordo: #1d3445;
+  --avviso: #10303d;
+  color: var(--testo);
+}
+.pagina-scura .piede { border-top-color: #1d3445; }
+.pagina-scura .avviso-richieste { background: #06131c; color: var(--testo); border-top-color: #009fe3; }
+.pagina-scura .condizioni { background: #06131c; color: var(--testo); border-top-color: #009fe3; }
+.pagina-scura .condizioni .pulsante { background: #009fe3; border-color: #009fe3; color: #001726; }
+.pagina-scura .condizioni .pulsante.secondario { background: transparent; color: #ffffff; }
+/* Pulsanti principali (come «Scarica gratis»): uguali in tutte le pagine, link e <button> */
+.pagina-scura .pulsante {
+  border-radius: 999px; padding: 11px 24px; color: #001726; background: #009fe3; border-color: #009fe3;
+  transition: background-color 0.15s, color 0.15s;
+}
+.pagina-scura .pulsante:hover { background: #33b5ea; border-color: #33b5ea; }
+.pagina-scura .pulsante.secondario { background: transparent; color: #ffffff; border-color: #009fe3; }
+.pagina-scura .pulsante.secondario:hover { background: rgba(0, 159, 227, 0.18); }
+/* Intestazione nera con il logo a lettere bianche (static/img/logo-xei-bianco.png, ricavato dal logo ufficiale) */
+.pagina-scura .testata { background: #000203; border-bottom-color: var(--azzurro); }
+.pagina-scura .testata .menu a, .pagina-scura .marchio span { color: #e8eef3; }
+.pagina-scura .testata .menu a:hover { color: #4cc3f5; }
+.pagina-scura .lingue summary { color: #9fb4c2; }
+.pagina-scura .lingue ul { background: #06131c; border-color: #1d3445; }
+.pagina-scura .lingue li a { color: #4cc3f5; }
+.pagina-scura .marchio img { background: none; padding: 0; }
+.pagina-scura .griglia .scheda { border-color: rgba(0, 159, 227, 0.35); border-radius: 16px; }
+
+/* Modulo della prova nella pagina dell'applicazione */
+.modulo-prova form { display: grid; gap: 0.75rem; max-width: 36rem; }
+.modulo-prova label { display: grid; gap: 0.25rem; }
+.modulo-prova label.spunta { display: flex; gap: 0.5rem; align-items: flex-start; }
+.modulo-prova input[type="text"], .modulo-prova input[type="email"], .modulo-prova select {
+  padding: 0.5rem; border: 1px solid #686A6F; border-radius: 4px; font: inherit; }
+.modulo-prova small { color: #686A6F; }
+/* campo trappola: fuori dallo schermo per le persone, visibile ai programmi automatici */
+.trappola { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+/* Ritorno al sito principale xeisrl.com, prima voce del menu */
+.pagina-scura .testata .menu a.sito-principale { color: #4cc3f5; }
+.pagina-scura .testata .menu a.sito-principale:hover { color: #ffffff; }
+.menu a { white-space: nowrap; }
+/* Telefono: il menu va su una riga sua, sotto il logo e la lingua, invece che in una colonna stretta */
+@media (max-width: 759px) {
+  .testata-riga .menu { order: 3; flex-basis: 100%; gap: 8px 18px; }
+}
+/* Manutenzione: messaggio al centro della pagina */
+.manutenzione { min-height: 60vh; display: flex; flex-direction: column; justify-content: center; gap: 28px; padding-top: 48px; padding-bottom: 48px; }
+.manutenzione h1 { font-size: clamp(1.6rem, 4vw, 2.6rem); line-height: 1.25; margin: 0 0 16px; }
+/* Anteprima interna (build.py --anteprima): fascia in alto su ogni pagina */
+.anteprima-avviso { background: #f2b705; color: #1a1300; text-align: center; font-weight: 600; padding: 6px 16px; font-size: 0.9rem; }
+.anteprima-avviso a { color: #1a1300; }
+/* Anteprima: programma spento sul sito pubblico */
+.etichetta-spento { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 2px 10px; border-radius: 999px; background: #f2b705; color: #1a1300; font-size: 0.8rem; font-weight: 600; }

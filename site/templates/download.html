@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% from "_acquisto.html" import pulsante_acquisto, pulsante_informazioni with context %}
+{% block titolo %}{{ t.download_titolo }}{% endblock %}
+{% block contenuto %}
+<h1>{{ t.download_titolo }}</h1>
+{% if config.get("solo_richieste") %}
+<p class="avviso-richieste-testo"><strong>{{ t.richieste_avviso }}</strong> {{ t.richieste_avviso_nuovi }}</p>
+<p>{{ t.richieste_modulo_intro }}</p>
+{% else %}
+<p>{{ testo('download_intro') }}</p>
+<section class="passi">
+  <h2>{{ t.download_come_titolo }}</h2>
+  <ol>
+    <li>{{ t.download_passo1 }}</li>
+    <li>{{ testo('download_passo2') }}</li>
+    <li>{{ t.download_passo3 }}</li>
+    <li>{{ t.download_passo4 }}</li>
+  </ol>
+</section>
+{% endif %}
+{% for addon in addons %}
+<article class="scheda download" id="{{ addon.id }}">
+  <div class="download-testo">
+    <h2>{{ addon.titolo }}{% if not addon.su_richiesta %} <span class="versione">{{ addon.versione }}</span>{% endif %}{% if addon.spento_sul_sito %} <span class="etichetta-spento">Spento sul sito pubblico</span>{% endif %}</h2>
+    <p>{{ addon.sommario }}</p>
+    {% if addon.su_richiesta %}
+    {# su richiesta: nessun pacchetto da scaricare, solo una richiesta di informazioni a info@ #}
+    <p class="azioni">{{ pulsante_informazioni(addon) }}</p>
+    {% else %}
+    <dl class="dati">
+      <dt>{{ t.addon_rilascio }}</dt><dd>{{ addon.data_rilascio }}</dd>
+      {% if not config.get("solo_richieste") %}<dt>{{ t.download_dimensione }}</dt><dd>{{ addon.file }} · {{ addon.dimensione_leggibile }}</dd>{% endif %}
+    </dl>
+    <p class="azioni">
+      {# Con il modulo del sito "Scarica gratis" porta al modulo e il pacchetto si scarica dalla pagina «Richiesta
+         ricevuta»; senza, apre Forms (o l'email) e scarica subito il pacchetto (sito.js). Con le condizioni d'uso
+         approvate, prima si accettano. #}
+      {% if config.get("solo_richieste") %}
+      {# solo richieste: avviso, poi il modulo dell'applicazione; nessun pacchetto #}
+      <a class="pulsante" href="{{ link_prova(addon) }}" data-azione="richiesta">{{ t.download_scarica_gratis }}</a>
+      {% else %}
+      <a class="pulsante" href="{{ link_prova(addon) }}" data-azione="prova"{% if not config.servizio_prove %} data-pacchetto="{{ addon.url_download }}"{% endif %}>{{ t.download_scarica_gratis }}</a>
+      {% endif %}
+      {{ pulsante_acquisto(addon) }}
+    </p>
+    {% if addon.prova_dal_programma and not config.get("solo_richieste") %}<p class="nota">{{ t.prova_dal_programma }}</p>{% endif %}
+    {% endif %}
+    {% if addon.app %}<p class="nota">{{ t.download_app_installazione | replace("{programma}", addon.pacchetto ~ ".exe") }}</p>{% endif %}
+    {% if not addon.su_richiesta %}<p class="nota">{{ t.download_guida_inviata }}</p>{% endif %}
+  </div>
+  {% if addon.anteprime %}
+  <a class="anteprima" href="{{ addon.anteprime[0] }}" data-immagini="{{ addon.anteprime | join(' ') }}">
+    <img src="{{ addon.anteprime[0] }}" alt="{{ t.anteprima_alt }} {{ addon.titolo }}" loading="lazy">
+    <span class="anteprima-etichetta">{{ t.anteprima_apri }} ({{ addon.anteprime | length }})</span>
+  </a>
+  {% endif %}
+</article>
+{% endfor %}
+<p class="nota">{{ t.download_nota_licenza }} <a href="mailto:{{ config.email_licenze }}">{{ config.email_licenze }}</a>.</p>
+
+<dialog class="galleria" aria-label="{{ t.anteprima_apri }}">
+  <button type="button" class="galleria-chiudi" aria-label="{{ t.chiudi }}">×</button>
+  <button type="button" class="galleria-precedente" aria-label="{{ t.anteprima_precedente }}">‹</button>
+  <img src="data:," alt="">
+  <button type="button" class="galleria-successiva" aria-label="{{ t.anteprima_successiva }}">›</button>
+  <p class="galleria-conteggio"></p>
+</dialog>
+
+{% include "_condizioni.html" %}
+{% include "_avviso_richieste.html" %}
+<script src="{{ url_base }}/static/js/sito.js" defer></script>
+{% endblock %}

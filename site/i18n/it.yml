@@ -1,0 +1,115 @@
+nome_lingua: Italiano
+lingua_scegli: Lingua
+menu_sito_principale: "← Torna a xeisrl.com"
+menu_home: Home
+menu_download: Download
+menu_privacy: Privacy
+home_titolo: Soluzioni software XEI
+home_intro: Soluzioni software sviluppate da XEI, pronte all'uso. Ogni applicazione si può provare gratuitamente per {giorni} giorni.
+home_addon_titolo: Le soluzioni software
+scheda_scopri: Scopri di più
+addon_versione: Versione
+addon_rilascio: Rilasciato il
+addon_lingue_programma: Lingue del programma
+addon_scarica: Scarica gratis
+download_titolo: Download
+download_intro: Scarica le applicazioni e provale gratuitamente per {giorni} giorni.
+download_come_titolo: Come funziona la prova
+download_passo1: Premi «Scarica gratis» e compila il modulo.
+download_passo2: Ricevi per email il codice di prova valido {giorni} giorni.
+download_passo3: "Installa il programma."
+download_passo4: "Inserisci il codice di prova nel menu Licenza del programma."
+download_dimensione: Dimensione
+download_nota_licenza: Senza un codice di licenza valido l'applicazione non si avvia. Per acquistare la licenza premi «Acquista» o scrivi a
+email_oggetto_prova: Richiesta prova
+email_corpo_prova: |
+  Buongiorno,
+  vorrei provare {addon} per {giorni} giorni.
+
+  Azienda:
+  Partita IVA:
+  Nome e cognome:
+  Paese:
+
+  Grazie
+privacy_titolo: Informativa sulla privacy
+privacy_in_preparazione: L'informativa sulla privacy è in preparazione.
+avviso_traduzione: Questo testo non è ancora disponibile nella tua lingua ed è mostrato in italiano.
+piede_contatti: Contatti
+download_scarica_gratis: Scarica gratis
+download_acquista: Acquista
+email_oggetto_acquisto: Richiesta acquisto
+email_corpo_acquisto: |
+  Buongiorno,
+  vorrei acquistare la licenza di {addon}.
+
+  Azienda:
+  Partita IVA:
+  Nome e cognome:
+  Paese:
+
+  Grazie
+richiedi_informazioni: Richiedi informazioni
+email_oggetto_informazioni: "Richiesta informazioni"
+email_corpo_informazioni: |
+  Buongiorno,
+  vorrei ricevere informazioni su {addon}.
+
+  Azienda:
+  Partita IVA:
+  Nome e cognome:
+  Paese:
+  Telefono:
+
+  Grazie
+anteprima_apri: Guarda le schermate
+anteprima_alt: Schermata di
+anteprima_precedente: Schermata precedente
+anteprima_successiva: Schermata successiva
+chiudi: Chiudi
+condizioni_sintesi: 'Il software può contenere errori e causare malfunzionamenti, perdite di dati o altri danni: va provato prima in un ambiente di test, con una copia dei dati. Nei limiti consentiti dalla legge, XEI S.r.l. non risponde dei danni derivanti dal suo uso.'
+condizioni_leggi: Leggi le condizioni d'uso complete
+condizioni_accetto: 'Ho letto e accetto le condizioni d''uso e confermo che, dopo aver fatto un backup completo, proverò il software in un ambiente di test prima di usarlo con dati reali.'
+condizioni_approvo: 'Ai sensi degli articoli 1341 e 1342 del Codice civile approvo specificamente gli articoli 3 (licenza d''uso e limiti), 4.6 (revoca della licenza), 5 (obblighi del cliente: test e backup), 6 (esclusione di garanzia, limitazione di responsabilità e manleva), 7.1 (risoluzione) e 7.5 (legge applicabile e foro competente) delle condizioni d''uso.'
+condizioni_nota: 'Le condizioni sono sempre disponibili nella pagina Condizioni d''uso del sito: conservane una copia.'
+condizioni_annulla: Annulla
+condizioni_continua: Continua
+download_app_installazione: 'Programma per Windows: estrai la cartella dello zip e avvia {programma}. Serve Microsoft Edge WebView2 Runtime.'
+richiedi_prova_titolo: Richiedi la prova gratuita
+richiedi_prova_intro: 'Controlla i dati e prosegui con il modulo: il codice di prova arriva per email ed è valido solo per questa società.'
+richiedi_prova_prodotto: Applicazione
+richiedi_prova_codice: Codice della società
+richiedi_prova_continua: Compila il modulo
+richiedi_prova_senza_dati: Per richiedere la prova installa l'applicazione e usa il pulsante Richiedi una prova nel menu Licenza dell'applicazione.
+prova_dal_programma: Installa l'applicazione e richiedi la prova dal menu Licenza › Richiedi una prova.
+modulo_titolo: Richiedi la prova gratuita
+modulo_intro: Compila il modulo e ricevi via email il codice per provare l'applicazione gratis per {giorni} giorni.
+modulo_nome: Nome e cognome
+modulo_azienda: Azienda
+modulo_partita_iva: Partita IVA
+modulo_paese: Paese
+modulo_scegli_paese: Scegli il paese…
+modulo_paesi: [Italia, Svizzera, Germania, Austria, Francia, Spagna, Turchia, Regno Unito, Stati Uniti, Altro]
+modulo_email: Email
+modulo_email_aiuto: Il codice di prova arriva a questo indirizzo.
+modulo_codice: Codice della società
+modulo_codice_aiuto: Lo trovi nel menu Licenza dell'applicazione (es. 7K3F-9QPA-2MXB).
+modulo_informativa: Ho letto l'informativa sulla privacy.
+modulo_invia: Invia la richiesta
+ricevuta_titolo: Richiesta ricevuta
+ricevuta_testo: Grazie! Tra pochi minuti ricevi un'email da {email}. Se non la trovi, controlla anche la posta indesiderata.
+ricevuta_scarica: "Scarica l'applicazione"
+non_valida_titolo: Richiesta non valida
+non_valida_testo: Alcuni dati mancano o non sono validi. Torna al modulo, controlla i campi e invia di nuovo la richiesta.
+non_valida_torna: Torna al modulo
+manutenzione_titolo: "Torna a trovarci il {giorno} {mese} {anno}"
+mesi: [gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre]
+# solo richieste fino al pagamento online (decisione di Ivan del 30/11/2026)
+richieste_avviso: "Dal 20 dicembre 2026 sarà attivo il pagamento online: potrai scaricare la prova di 30 giorni o acquistare in autonomia tutti i prodotti pubblicati."
+richieste_avviso_nuovi: "Troverai anche nuovi prodotti da scaricare!"
+richieste_modulo_titolo: "Invia la tua richiesta"
+richieste_modulo_intro: "Compila il modulo con i dati della tua società: ti risponderemo per email."
+richieste_email_aiuto: "Ti risponderemo a questo indirizzo."
+richieste_ricevuta: "Grazie! Abbiamo ricevuto la tua richiesta: ti risponderemo all'indirizzo email che hai indicato."
+richieste_codice_aiuto: "Facoltativo: se hai già installato l'applicazione, lo trovi nel menu Licenza (es. 7K3F-9QPA-2MXB)."
+download_guida_inviata: "La guida di installazione te la mandiamo noi."

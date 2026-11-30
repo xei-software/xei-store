@@ -1,0 +1,34 @@
+# Configurazione generale del sito delle soluzioni software XEI.
+nome_sito: XEI Store
+azienda: XEI S.r.l.
+repository: xei-software/xei-store
+# Dominio personalizzato di GitHub Pages (file CNAME del sito).
+dominio: store.xeisrl.com
+# Sito principale di XEI: ogni pagina dello store ha il collegamento per tornarci (menu e piè di pagina).
+sito_principale: https://xeisrl.com/
+lingue: [it, en, fr, de, tr, es]
+lingua_predefinita: it
+# Casella che riceve le registrazioni e invia i codici di prova.
+email_licenze: license@xeisrl.com
+# Contatto generale del sito (piè di pagina) e richieste di informazioni dei programmi su richiesta.
+email_informazioni: info@xeisrl.com
+# Microsoft Forms non si usa più (modulo del sito acceso il 06/11/2026): resta vuoto.
+# Indirizzo del modulo Microsoft Forms per la registrazione: il link precompilato di Forms («Ottieni collegamento
+# precompilato») con {addon} al posto della scelta della domanda «Add-on» e {lingua} al posto di quella della domanda
+# «Lingua per le email». Finché è vuoto, il pulsante "Scarica gratis" apre un'email a email_licenze.
+# Se il link contiene anche {richiesta} (scelta della domanda «Richiesta»), il modulo serve a entrambi i pulsanti: diventa
+# richiesta_prova o richiesta_acquisto. Senza {richiesta}, "Acquista" apre un'email di acquisto a email_licenze.
+modulo_registrazione: ""
+# Prodotti che il modulo Forms ha nell'elenco «Add-on»: per gli altri i pulsanti aprono l'email a email_licenze.
+prodotti_modulo: []
+giorni_prova: 30
+# Indirizzo del modulo del sito nel servizio delle prove (POST /api/richiesta di xei-trial-service), senza Microsoft
+# Forms: quando c'è, ogni pagina di applicazione ha il modulo e "Scarica gratis" porta lì. Vuoto = modulo_registrazione.
+servizio_prove: "https://xei-prove-wx5wrugkh6kac.azurewebsites.net/api/richiesta"
+# Scelte della domanda «Richiesta» del modulo, identiche a quelle di Forms.
+richiesta_prova: Prova gratuita
+richiesta_acquisto: Acquisto
+# Solo richieste (decisione di Ivan del 30/11/2026, fino al pagamento online del 20/12/2026): «Scarica gratis» mostra
+# l'avviso e porta al modulo; nessun pacchetto si scarica dal sito. Il servizio delle prove va con SoloRichieste=true
+# (nessun codice automatico: la richiesta arriva a license@). Per tornare ai download togliere questa riga.
+solo_richieste: true

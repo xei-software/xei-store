@@ -1,0 +1,115 @@
+nome_lingua: English
+lingua_scegli: Language
+menu_sito_principale: "← Back to xeisrl.com"
+menu_home: Home
+menu_download: Downloads
+menu_privacy: Privacy
+home_titolo: XEI software solutions
+home_intro: Ready-to-use software solutions developed by XEI. Every application can be tried free of charge for {giorni} days.
+home_addon_titolo: Software solutions
+scheda_scopri: Learn more
+addon_versione: Version
+addon_rilascio: Released on
+addon_lingue_programma: Program languages
+addon_scarica: Free download
+download_titolo: Downloads
+download_intro: Download the applications and try them free of charge for {giorni} days.
+download_come_titolo: How the trial works
+download_passo1: Click «Free download» and fill in the form.
+download_passo2: You will receive by email a trial code valid for {giorni} days.
+download_passo3: "Install the program."
+download_passo4: "Enter the trial code in the program's License menu."
+download_dimensione: Size
+download_nota_licenza: The application does not start without a valid license code. To buy a license, click «Buy» or write to
+email_oggetto_prova: Trial request
+email_corpo_prova: |
+  Hello,
+  I would like to try {addon} for {giorni} days.
+
+  Company:
+  VAT number:
+  First and last name:
+  Country:
+
+  Thank you
+privacy_titolo: Privacy policy
+privacy_in_preparazione: The privacy policy is being prepared.
+avviso_traduzione: This text is not yet available in your language and is shown in Italian.
+piede_contatti: Contact
+download_scarica_gratis: Free download
+download_acquista: Buy
+email_oggetto_acquisto: Purchase request
+email_corpo_acquisto: |
+  Hello,
+  I would like to buy a license for {addon}.
+
+  Company:
+  VAT number:
+  First and last name:
+  Country:
+
+  Thank you
+richiedi_informazioni: Request information
+email_oggetto_informazioni: "Information request"
+email_corpo_informazioni: |
+  Hello,
+  I would like to receive information about {addon}.
+
+  Company:
+  VAT number:
+  First and last name:
+  Country:
+  Phone:
+
+  Thank you
+anteprima_apri: View screenshots
+anteprima_alt: Screenshot of
+anteprima_precedente: Previous screenshot
+anteprima_successiva: Next screenshot
+chiudi: Close
+condizioni_sintesi: 'The software may contain errors and cause malfunctions, data loss or other damage: it must first be tested in a test environment, with a copy of the data. To the extent permitted by law, XEI S.r.l. is not liable for damage arising from its use.'
+condizioni_leggi: Read the full terms of use
+condizioni_accetto: 'I have read and accept the terms of use and confirm that, after making a full backup, I will test the software in a test environment before using it with real data.'
+condizioni_approvo: 'Pursuant to articles 1341 and 1342 of the Italian Civil Code, I specifically approve articles 3 (licence and restrictions), 4.6 (revocation of the licence), 5 (customer obligations: testing and backup), 6 (disclaimer of warranty, limitation of liability and indemnification), 7.1 (termination) and 7.5 (governing law and place of jurisdiction) of the terms of use.'
+condizioni_nota: 'The terms are always available on the Terms of use page of the website: keep a copy.'
+condizioni_annulla: Cancel
+condizioni_continua: Continue
+download_app_installazione: 'Windows program: extract the folder from the zip and start {programma}. Microsoft Edge WebView2 Runtime is required.'
+richiedi_prova_titolo: Request the free trial
+richiedi_prova_intro: 'Check the data and continue with the form: the trial code arrives by email and is valid only for this company.'
+richiedi_prova_prodotto: Application
+richiedi_prova_codice: Company code
+richiedi_prova_continua: Fill in the form
+richiedi_prova_senza_dati: To request the trial, install the application and use the Request a trial button in the application's License menu.
+prova_dal_programma: Install the application and request the trial from the License › Request a trial menu.
+modulo_titolo: Request the free trial
+modulo_intro: Fill in the form and receive by email the code to try the application free of charge for {giorni} days.
+modulo_nome: First and last name
+modulo_azienda: Company
+modulo_partita_iva: VAT number
+modulo_paese: Country
+modulo_scegli_paese: Choose the country…
+modulo_paesi: [Italy, Switzerland, Germany, Austria, France, Spain, Türkiye, United Kingdom, United States, Other]
+modulo_email: Email
+modulo_email_aiuto: The trial code is sent to this address.
+modulo_codice: Company code
+modulo_codice_aiuto: You find it in the application's License menu (e.g. 7K3F-9QPA-2MXB).
+modulo_informativa: I have read the privacy policy.
+modulo_invia: Send the request
+ricevuta_titolo: Request received
+ricevuta_testo: Thank you! In a few minutes you will receive an email from {email}. If you can't find it, please also check your spam folder.
+ricevuta_scarica: "Download the application"
+non_valida_titolo: Invalid request
+non_valida_testo: Some data are missing or not valid. Go back to the form, check the fields and send the request again.
+non_valida_torna: Back to the form
+manutenzione_titolo: "Come back and visit us on {giorno} {mese} {anno}"
+mesi: [January, February, March, April, May, June, July, August, September, October, November, December]
+# solo richieste fino al pagamento online (decisione di Ivan del 30/11/2026)
+richieste_avviso: "From 20 December 2026 online payment will be available: you will be able to download the 30-day trial or buy any published product on your own."
+richieste_avviso_nuovi: "You will also find new products to download!"
+richieste_modulo_titolo: "Send your request"
+richieste_modulo_intro: "Fill in the form with your company details: we will reply by email."
+richieste_email_aiuto: "We will reply to this address."
+richieste_ricevuta: "Thank you! We have received your request: we will reply to the email address you provided."
+richieste_codice_aiuto: "Optional: if you have already installed the application, you can find it in its License menu (e.g. 7K3F-9QPA-2MXB)."
+download_guida_inviata: "We send you the installation guide."
