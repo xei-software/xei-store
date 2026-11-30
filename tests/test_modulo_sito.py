@@ -211,3 +211,18 @@ def test_la_ricevuta_mostra_solo_l_applicazione_del_modulo():
               f" r.prodottoRicevuta({json.dumps(prodotti)}, '?prodotto=XEI.Altro'), r.prodottoRicevuta({json.dumps(prodotti)}, '')]))")
     uscita = json.loads(subprocess.run(["node", "-e", codice], capture_output=True, text=True, check=True).stdout)
     assert uscita == ["XEI.RateUpdater", None, None]  # senza prodotto valido restano visibili tutte
+
+
+def test_la_privacy_si_accetta_nella_finestra_delle_condizioni(sito):
+    # Richiesta di Ivan (29/11/2026): la spunta dell'informativa sta nella finestra delle condizioni. Il modulo la tiene
+    # solo per chi non ha JavaScript (lo script la nasconde e la segna quando le condizioni sono accettate) e manda al
+    # servizio la versione delle condizioni accettate.
+    versione = build.leggi_contenuto("it", "pagine/condizioni.md", "it")[0]["versione"]
+    for lingua in build.carica_config()["lingue"]:
+        testo = (sito / lingua / "addons" / f"{build.addons_con_pacchetto()[0]['id']}.html").read_text(encoding="utf-8")
+        finestra = testo[testo.index('<dialog class="condizioni"'):testo.index("</dialog>")]
+        assert 'name="informativa"' in finestra and f'href="/{lingua}/privacy.html"' in finestra, lingua
+        assert f'data-versione="{versione}"' in finestra, lingua
+        modulo = _modulo(sito, lingua, build.addons_con_pacchetto()[0]["id"])
+        assert '<input type="hidden" name="condizioni" value="">' in modulo, lingua
+        assert 'class="spunta informativa-modulo"' in modulo, lingua

@@ -155,8 +155,11 @@ def test_con_condizioni_approvate_i_pulsanti_chiedono_l_accettazione(tmp_path, m
         testo = html.unescape((uscita / lingua / "download.html").read_text(encoding="utf-8"))
         assert '<dialog class="condizioni"' in testo, lingua
         assert f'href="/{lingua}/condizioni.html"' in testo, lingua
-        # due spunte: accettazione e approvazione specifica delle clausole (artt. 1341 e 1342 c.c.)
-        assert testo.count('type="checkbox"') == 2, lingua
+        # tre spunte: accettazione, approvazione specifica delle clausole (artt. 1341 e 1342 c.c.) e informativa privacy
+        # (richiesta di Ivan del 29/11/2026: la privacy nella stessa finestra, non dopo nel modulo)
+        assert testo.count('type="checkbox"') == 3, lingua
+        finestra = testo[testo.index('<dialog class="condizioni"'):testo.index("</dialog>", testo.index('<dialog class="condizioni"'))]
+        assert f'href="/{lingua}/privacy.html"' in finestra and testi["modulo_informativa"] in finestra, lingua
         assert testi["condizioni_approvo"] in testo and "1341" in testi["condizioni_approvo"], lingua
         assert (uscita / lingua / "condizioni.html").exists(), lingua
 

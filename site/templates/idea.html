@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block titolo %}{{ t.idea_titolo }}{% endblock %}
+{% block contenuto %}
+{# «Dai forma alla tua idea»: un normale modulo HTML con allegati (funziona senza JavaScript), inviato al servizio
+   (POST /api/idea), che lo manda a info@. Nessuno script o servizio di altri siti; sito_web è la trappola. #}
+<h1>{{ t.idea_titolo }}</h1>
+<p class="sommario">{{ t.idea_sottotitolo }}</p>
+<section class="modulo-prova modulo-idea" id="idea">
+  <form id="modulo-idea" method="post" enctype="multipart/form-data" action="{{ config.servizio_idee }}" accept-charset="utf-8"
+        data-troppi-file="{{ t.idea_troppi_file }}">
+    <input type="hidden" name="lingua" value="{{ lingua }}">
+    <label>{{ t.idea_nome }} <input type="text" name="nome" maxlength="100" autocomplete="name" required></label>
+    <label>{{ t.idea_azienda }} <input type="text" name="azienda" maxlength="150" autocomplete="organization" required></label>
+    <label>{{ t.idea_email }} <input type="email" name="email" maxlength="254" autocomplete="email" required>
+      <small>{{ t.idea_email_aiuto }}</small></label>
+    <label>{{ t.idea_telefono }} <input type="tel" name="telefono" maxlength="30" autocomplete="tel"></label>
+    <label>{{ t.idea_testo }} <textarea name="idea" rows="8" minlength="20" maxlength="5000" required></textarea>
+      <small>{{ t.idea_testo_aiuto }}</small></label>
+    <label>{{ t.idea_allegati }} <input type="file" name="allegati" multiple accept=".pdf,.docx,.xlsx,.png,.jpg,.jpeg,.txt,.csv">
+      <small>{{ t.idea_allegati_aiuto }}</small></label>
+    <p class="avviso" id="idea-avviso" role="alert" hidden></p>
+    <div class="trappola" aria-hidden="true"><label>Web <input type="text" name="sito_web" tabindex="-1" autocomplete="off"></label></div>
+    <label class="spunta"><input type="checkbox" name="informativa" value="si" required>
+      <span><a href="{{ url_base }}/{{ lingua }}/privacy.html">{{ t.idea_informativa }}</a></span></label>
+    <p class="azioni"><button type="submit" class="pulsante">{{ t.idea_invia }}</button></p>
+  </form>
+</section>
+<script src="{{ url_base }}/static/js/idea.js" defer></script>
+{% endblock %}

@@ -12,6 +12,13 @@
   {% endif %}
   <a class="pulsante" href="{{ url_base }}/{{ lingua }}/download.html">{{ t.menu_download }}</a>
 </section>
+{% if config.get("servizio_idee") %}
+<section class="scheda idea-riquadro">
+  <h2>{{ t.idea_titolo }}</h2>
+  <p>{{ t.idea_sottotitolo }}</p>
+  <a class="pulsante" href="{{ url_base }}/{{ lingua }}/idea.html">{{ t.idea_pulsante }}</a>
+</section>
+{% endif %}
 <h2>{{ t.home_addon_titolo }}</h2>
 <div class="griglia">
   {% for addon in addons %}
