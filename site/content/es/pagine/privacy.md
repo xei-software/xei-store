@@ -8,9 +8,9 @@ stato: approvato
 # Política de privacidad
 
 Información conforme a los artículos 13 y 14 del Reglamento (UE) 2016/679 (RGPD) para quienes visitan
-este sitio y para quienes solicitan la prueba gratuita de una aplicación de XEI.
+este sitio para quienes solicitan la prueba gratuita de una aplicación de XEI y para quienes envían una solicitud de desarrollo.
 
-Vigente desde el 6 de noviembre de 2026.
+Vigente desde el 1 de diciembre de 2026.
 
 ## Responsable del tratamiento
 
@@ -61,10 +61,30 @@ no se puede activar.
 Para los clientes, durante la relación y después durante los plazos previstos por las normas civiles y
 fiscales.
 
+## Solicitudes de desarrollo («Dé forma a su idea»)
+
+Con el formulario «Dé forma a su idea» se describe una aplicación que se desea realizar y se pueden
+adjuntar archivos. El formulario envía a XEI S.r.l. un correo con la solicitud y los adjuntos, desde
+un buzón usado solo para ello. El servicio del formulario no conserva la solicitud: para limitar los
+abusos solo cuenta las solicitudes del día, con huellas (hash) y nunca con los datos en claro.
+
+**Datos tratados**: nombre y apellidos, empresa, dirección de correo, teléfono si se indica,
+descripción de la idea y archivos adjuntos, con los datos que contienen. No adjunte datos personales
+de terceros que la solicitud no necesite.
+
+**Finalidades**: evaluar la solicitud y volver a contactar con quien la envió.
+
+**Base jurídica**: medidas precontractuales adoptadas a petición del interesado (artículo 6,
+apartado 1, letra b del RGPD).
+
+**Conservación**: la copia en el buzón que recibe el formulario se elimina a los 30 días; la
+solicitud y los adjuntos se conservan 12 meses en el correo de XEI S.r.l., o menos si se solicita
+antes su eliminación.
+
 ## Destinatarios de los datos
 
 Los datos los tratan el personal autorizado de XEI S.r.l. y los proveedores de los servicios de correo
-electrónico, emisión y envío automático de los códigos (Microsoft) y alojamiento (GitHub),
+electrónico, emisión y envío automático de los códigos y formulario de solicitudes de desarrollo (Microsoft, en la Unión Europea) y alojamiento (GitHub),
 designados encargados del tratamiento. No se venden ni se difunden y no se utilizan para publicidad.
 
 ## Derechos del interesado

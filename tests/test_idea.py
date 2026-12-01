@@ -94,3 +94,15 @@ def test_senza_servizio_idee_la_pagina_non_c_e(tmp_path):
     build.genera_sito(tmp_path, config={k: v for k, v in build.carica_config().items() if k != "servizio_idee"})
     assert not (tmp_path / "it" / "idea.html").exists()
     assert "idea.html" not in _leggi(tmp_path, "it", "index.html")
+
+
+def test_con_la_pagina_pubblica_l_informativa_parla_delle_idee():
+    # Il modulo rimanda all'informativa: con «servizio_idee» acceso la privacy approvata di ogni lingua deve avere il
+    # paragrafo «Dai forma alla tua idea» (revisione del Coordinatore Documentazione, 12 mesi), con il titolo della sezione.
+    config = build.carica_config()
+    if not config.get("servizio_idee"):
+        pytest.skip("pagina delle idee spenta")
+    for lingua in config["lingue"]:
+        intestazione, corpo, tradotto = build.leggi_contenuto(lingua, "pagine/privacy.md", config["lingua_predefinita"])
+        assert intestazione.get("stato") == "approvato" and tradotto, lingua
+        assert build.carica_testi(lingua)["idea_titolo"] in corpo, lingua

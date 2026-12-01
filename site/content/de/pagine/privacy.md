@@ -8,9 +8,9 @@ stato: approvato
 # Datenschutzerklärung
 
 Information nach Artikel 13 und 14 der Verordnung (EU) 2016/679 (DSGVO) für Besucher dieser Website
-und für Personen, die den kostenlosen Test einer XEI-Anwendung anfordern.
+für Personen, die den kostenlosen Test einer XEI-Anwendung anfordern, und für Personen, die eine Entwicklungsanfrage senden.
 
-Gültig ab 6. November 2026.
+Gültig ab 1. Dezember 2026.
 
 ## Verantwortlicher
 
@@ -61,10 +61,31 @@ Test nicht aktiviert werden.
 für die Dauer der Geschäftsbeziehung und danach für die gesetzlichen zivil- und steuerrechtlichen
 Fristen.
 
+## Entwicklungsanfragen („Geben Sie Ihrer Idee Form“)
+
+Mit dem Formular „Geben Sie Ihrer Idee Form“ beschreiben Sie eine Anwendung, die Sie umsetzen lassen
+möchten, und können Dateien anhängen. Das Formular sendet XEI S.r.l. eine E-Mail mit der Anfrage und
+den Anhängen, von einem Postfach, das nur dafür genutzt wird. Der Dienst des Formulars speichert die
+Anfrage nicht: Um Missbrauch zu begrenzen, zählt er nur die Anfragen des Tages, mit Fingerabdrücken
+(Hashes) und nie mit den Daten im Klartext.
+
+**Verarbeitete Daten**: Vor- und Nachname, Unternehmen, E-Mail-Adresse, Telefon, falls angegeben,
+Beschreibung der Idee und angehängte Dateien mit den darin enthaltenen Daten. Hängen Sie keine
+personenbezogenen Daten Dritter an, die für die Anfrage nicht nötig sind.
+
+**Zwecke**: Prüfung der Anfrage und Kontaktaufnahme mit der Person, die sie gesendet hat.
+
+**Rechtsgrundlage**: vorvertragliche Maßnahmen auf Anfrage der betroffenen Person (Artikel 6
+Absatz 1 Buchstabe b DSGVO).
+
+**Speicherdauer**: Die Kopie im Postfach, das das Formular empfängt, wird nach 30 Tagen gelöscht;
+Anfrage und Anhänge bleiben 12 Monate im E-Mail-System von XEI S.r.l., oder kürzer, wenn ihre Löschung
+früher verlangt wird.
+
 ## Empfänger der Daten
 
 Die Daten werden von befugten Mitarbeitern der XEI S.r.l. und von den Anbietern der Dienste für
-E-Mail, automatische Ausstellung und Versand der Codes (Microsoft) sowie Hosting (GitHub) verarbeitet,
+E-Mail, automatische Ausstellung und Versand der Codes und das Formular für Entwicklungsanfragen (Microsoft, in der Europäischen Union) sowie Hosting (GitHub) verarbeitet,
 die als Auftragsverarbeiter benannt sind. Sie werden weder verkauft noch verbreitet und nicht für
 Werbung verwendet.
 
