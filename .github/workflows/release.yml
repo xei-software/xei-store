@@ -27,7 +27,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
       # Con «solo_richieste» in site/config.yml dal sito non si scarica nulla (decisione di Ivan del 30/11/2026,
-      # fino al pagamento online del 20/12/2026): nessuna Release pubblica nuova.
+      # nessuna data per la vendita online, Issue 19 di xei-core): nessuna Release pubblica nuova.
       - name: Download sospesi?
         id: sospesi
         run: |

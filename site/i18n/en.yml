@@ -105,8 +105,7 @@ non_valida_torna: Back to the form
 manutenzione_titolo: "Come back and visit us on {giorno} {mese} {anno}"
 mesi: [January, February, March, April, May, June, July, August, September, October, November, December]
 # solo richieste fino al pagamento online (decisione di Ivan del 30/11/2026)
-richieste_avviso: "From 20 December 2026 online payment will be available: you will be able to download the 30-day trial or buy any published product on your own."
-richieste_avviso_nuovi: "You will also find new products to download!"
+richieste_avviso: "Online purchasing is coming soon. In the meantime, request the trial with the form: we will get back to you."
 richieste_modulo_titolo: "Send your request"
 richieste_modulo_intro: "Fill in the form with your company details: we will reply by email."
 richieste_email_aiuto: "We will reply to this address."

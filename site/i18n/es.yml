@@ -105,8 +105,7 @@ non_valida_torna: Volver al formulario
 manutenzione_titolo: "Vuelva a visitarnos el {giorno} de {mese} de {anno}"
 mesi: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
 # solo richieste fino al pagamento online (decisione di Ivan del 30/11/2026)
-richieste_avviso: "A partir del 20 de diciembre de 2026 estará disponible el pago en línea: podrá descargar la prueba de 30 días o comprar por su cuenta cualquier producto publicado."
-richieste_avviso_nuovi: "¡También encontrará nuevos productos para descargar!"
+richieste_avviso: "La compra en línea llegará pronto. Mientras tanto, solicite la prueba con el formulario: le responderemos."
 richieste_modulo_titolo: "Envíe su solicitud"
 richieste_modulo_intro: "Rellene el formulario con los datos de su empresa: le responderemos por correo electrónico."
 richieste_email_aiuto: "Le responderemos a esta dirección."
