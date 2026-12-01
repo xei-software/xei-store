@@ -393,6 +393,17 @@ def genera_sito(cartella_uscita, url_base=URL_BASE_PREDEFINITO, config=None, ant
                    messaggio=testi["non_valida_testo"], ritorno=True,
                    pagine_ritorno={addon["pacchetto"]: addon["pagina"] for addon in addons if not addon["su_richiesta"]})
 
+        if config.get("servizio_idee"):
+            # «Dai forma alla tua idea»: modulo e pagine di esito del servizio (POST /api/idea)
+            pagina("idea.html", "idea.html")
+            pagina("idea_esito.html", "idea-ricevuta.html", titolo_pagina=testi["idea_ricevuta_titolo"],
+                   messaggio=testi["idea_ricevuta_testo"], motivi=None, ritorno=False)
+            pagina("idea_esito.html", "idea-non-riuscita.html", titolo_pagina=testi["idea_non_riuscita_titolo"],
+                   messaggio=testi["idea_non_riuscita_testo"], motivi=None, ritorno=True)
+            pagina("idea_esito.html", "idea-non-valida.html", titolo_pagina=testi["idea_non_valida_titolo"],
+                   messaggio="", ritorno=True,
+                   motivi=[(codice, testi[f"idea_motivo_{codice}"]) for codice in ("file", "dimensione", "dati")])
+
     radice = {"config": config, "url_base": url_base, "lingue": lingue, "nomi_lingue": nomi_lingue,
               "lingua_predefinita": config["lingua_predefinita"]}
     _scrivi(cartella_uscita, "index.html", ambiente.get_template("scelta_lingua.html").render(**radice))

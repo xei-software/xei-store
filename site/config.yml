@@ -25,6 +25,9 @@ giorni_prova: 30
 # Indirizzo del modulo del sito nel servizio delle prove (POST /api/richiesta di xei-trial-service), senza Microsoft
 # Forms: quando c'è, ogni pagina di applicazione ha il modulo e "Scarica gratis" porta lì. Vuoto = modulo_registrazione.
 servizio_prove: "https://xei-prove-wx5wrugkh6kac.azurewebsites.net/api/richiesta"
+# «Dai forma alla tua idea» (richiesta di Ivan del 30/11/2026): indirizzo del modulo nel servizio (POST /api/idea di
+# xei-trial-service). Quando c'è, il sito ha la pagina idea.html, il riquadro nella home e la voce nel menu.
+servizio_idee: "https://xei-prove-wx5wrugkh6kac.azurewebsites.net/api/idea"
 # Scelte della domanda «Richiesta» del modulo, identiche a quelle di Forms.
 richiesta_prova: Prova gratuita
 richiesta_acquisto: Acquisto

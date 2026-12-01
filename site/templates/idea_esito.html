@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titolo %}{{ titolo_pagina }}{% endblock %}
+{% block contenuto %}
+{# pagine a cui rimanda il servizio dopo il modulo «Dai forma alla tua idea»: nulla preso dall'indirizzo finisce nella
+   pagina; per «non valida» lo script mostra solo uno dei messaggi fissi (?motivo=file|dimensione|dati) #}
+<h1>{{ titolo_pagina }}</h1>
+{% if motivi %}
+{% for codice, testo_motivo in motivi %}<p class="motivo" data-motivo="{{ codice }}">{{ testo_motivo }}</p>
+{% endfor %}
+<script src="{{ url_base }}/static/js/idea.js" defer></script>
+{% else %}
+<p>{{ messaggio }}</p>
+{% endif %}
+<p class="azioni"><a class="pulsante" href="{{ url_base }}/{{ lingua }}/idea.html">{{ t.idea_torna if motivi or ritorno else t.menu_home }}</a></p>
+{% endblock %}
