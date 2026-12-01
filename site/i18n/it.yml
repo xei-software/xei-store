@@ -105,8 +105,7 @@ non_valida_torna: Torna al modulo
 manutenzione_titolo: "Torna a trovarci il {giorno} {mese} {anno}"
 mesi: [gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre]
 # solo richieste fino al pagamento online (decisione di Ivan del 30/11/2026)
-richieste_avviso: "Dal 20 dicembre 2026 sarà attivo il pagamento online: potrai scaricare la prova di 30 giorni o acquistare in autonomia tutti i prodotti pubblicati."
-richieste_avviso_nuovi: "Troverai anche nuovi prodotti da scaricare!"
+richieste_avviso: "L'acquisto online arriverà a breve. Nel frattempo richiedi la prova con il modulo: ti rispondiamo noi."
 richieste_modulo_titolo: "Invia la tua richiesta"
 richieste_modulo_intro: "Compila il modulo con i dati della tua società: ti risponderemo per email."
 richieste_email_aiuto: "Ti risponderemo a questo indirizzo."

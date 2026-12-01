@@ -4,7 +4,7 @@
 {% block contenuto %}
 <h1>{{ t.download_titolo }}</h1>
 {% if config.get("solo_richieste") %}
-<p class="avviso-richieste-testo"><strong>{{ t.richieste_avviso }}</strong> {{ t.richieste_avviso_nuovi }}</p>
+<p class="avviso-richieste-testo"><strong>{{ t.richieste_avviso }}</strong></p>
 <p>{{ t.richieste_modulo_intro }}</p>
 {% else %}
 <p>{{ testo('download_intro') }}</p>

@@ -105,8 +105,7 @@ non_valida_torna: Forma dön
 manutenzione_titolo: "{giorno} {mese} {anno}'da tekrar bekleriz"
 mesi: [Ocak, Şubat, Mart, Nisan, Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim, Kasım, Aralık]
 # solo richieste fino al pagamento online (decisione di Ivan del 30/11/2026)
-richieste_avviso: "20 Aralık 2026'dan itibaren çevrimiçi ödeme kullanılabilir olacak: 30 günlük deneme sürümünü indirebilecek veya yayımlanan tüm ürünleri kendiniz satın alabileceksiniz."
-richieste_avviso_nuovi: "Ayrıca indirebileceğiniz yeni ürünler de bulacaksınız!"
+richieste_avviso: "Çevrimiçi satın alma yakında geliyor. Bu arada denemeyi formla talep edin: size biz yanıt vereceğiz."
 richieste_modulo_titolo: "Talebinizi gönderin"
 richieste_modulo_intro: "Formu şirketinizin bilgileriyle doldurun: size e-posta ile yanıt vereceğiz."
 richieste_email_aiuto: "Bu adrese yanıt vereceğiz."

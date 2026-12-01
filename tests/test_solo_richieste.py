@@ -47,10 +47,12 @@ def test_nessuna_pagina_porta_a_un_pacchetto(sito):
 def test_ogni_lingua_ha_l_avviso_e_i_testi_delle_richieste():
     for lingua in build.carica_config()["lingue"]:
         testi = build.carica_testi(lingua)
-        for chiave in ("richieste_avviso", "richieste_avviso_nuovi", "richieste_modulo_titolo", "richieste_modulo_intro",
+        for chiave in ("richieste_avviso", "richieste_modulo_titolo", "richieste_modulo_intro",
                        "richieste_email_aiuto", "richieste_ricevuta"):
             assert testi.get(chiave, "").strip(), (lingua, chiave)
-        assert "20" in _h(testi["richieste_avviso"]) and "2026" in _h(testi["richieste_avviso"]), lingua
+        # decisione di Ivan ed Enrico del 01/12/2026 (Issue 19 di xei-core): sul sito nessuna data della vendita online
+        assert not re.search(r"\b20\b|2026", testi["richieste_avviso"]), lingua
+        assert "richieste_avviso_nuovi" not in testi, lingua
 
 
 def test_scarica_gratis_apre_l_avviso_e_porta_al_modulo(sito):
@@ -63,7 +65,6 @@ def test_scarica_gratis_apre_l_avviso_e_porta_al_modulo(sito):
                 avviso = re.search(r'<dialog class="avviso-richieste".*?</dialog>', pagina, re.S)
                 assert avviso, (lingua, addon["id"])
                 assert _h(testi["richieste_avviso"]) in avviso.group(0)
-                assert _h(testi["richieste_avviso_nuovi"]) in avviso.group(0)
 
 
 def test_il_modulo_resta_e_dice_che_ci_si_sente_per_email(sito):

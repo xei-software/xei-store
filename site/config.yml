@@ -31,7 +31,7 @@ servizio_idee: "https://xei-prove-wx5wrugkh6kac.azurewebsites.net/api/idea"
 # Scelte della domanda «Richiesta» del modulo, identiche a quelle di Forms.
 richiesta_prova: Prova gratuita
 richiesta_acquisto: Acquisto
-# Solo richieste (decisione di Ivan del 30/11/2026, fino al pagamento online del 20/12/2026): «Scarica gratis» mostra
+# Solo richieste (decisione di Ivan del 30/11/2026; nessuna data per la vendita online, Issue 19 di xei-core): «Scarica gratis» mostra
 # l'avviso e porta al modulo; nessun pacchetto si scarica dal sito. Il servizio delle prove va con SoloRichieste=true
 # (nessun codice automatico: la richiesta arriva a license@). Per tornare ai download togliere questa riga.
 solo_richieste: true
