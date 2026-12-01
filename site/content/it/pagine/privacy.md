@@ -8,9 +8,9 @@ stato: approvato
 # Informativa sulla privacy
 
 Informativa ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR) per chi visita
-questo sito e per chi richiede la prova gratuita di un'applicazione XEI.
+questo sito per chi richiede la prova gratuita di un'applicazione XEI e per chi invia una richiesta di sviluppo.
 
-In vigore dal 6 novembre 2026.
+In vigore dal 1° dicembre 2026.
 
 ## Titolare del trattamento
 
@@ -60,10 +60,30 @@ la prova non si può attivare.
 **Conservazione**: 36 mesi dalla richiesta, se alla prova non segue l'acquisto della licenza. Per i
 clienti, per la durata del rapporto e poi per i tempi previsti dalle norme civili e fiscali.
 
+## Richieste di sviluppo («Dai forma alla tua idea»)
+
+Con il modulo «Dai forma alla tua idea» si descrive un'applicazione che si vorrebbe realizzare e si
+possono allegare dei file. Il modulo invia a XEI S.r.l. un'email con la richiesta e gli allegati, da
+una casella usata solo per questo. Il servizio del modulo non conserva la richiesta: per limitare gli
+abusi conta solo le richieste del giorno, con impronte (hash) e mai con i dati in chiaro.
+
+**Dati trattati**: nome e cognome, società, indirizzo email, telefono se indicato, descrizione
+dell'idea e file allegati, con i dati che contengono. Non allegare dati personali di terzi che non
+servono alla richiesta.
+
+**Finalità**: valutare la richiesta e ricontattare chi l'ha inviata.
+
+**Base giuridica**: misure precontrattuali prese su richiesta dell'interessato (articolo 6,
+paragrafo 1, lettera b del GDPR).
+
+**Conservazione**: la copia nella casella che riceve il modulo si cancella dopo 30 giorni; la
+richiesta e gli allegati restano 12 mesi nella posta di XEI S.r.l., o meno se se ne chiede prima la
+cancellazione.
+
 ## Chi riceve i dati
 
 I dati sono trattati dal personale autorizzato di XEI S.r.l. e dai fornitori dei servizi di posta
-elettronica, del rilascio e dell'invio automatico dei codici (Microsoft) e di hosting (GitHub),
+elettronica, del rilascio e dell'invio automatico dei codici e del modulo delle richieste di sviluppo (Microsoft, nell'Unione europea) e di hosting (GitHub),
 nominati responsabili del trattamento. Non sono venduti né diffusi e non sono usati per invii
 pubblicitari.
 

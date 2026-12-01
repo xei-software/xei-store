@@ -177,8 +177,10 @@ def test_nessuna_pagina_del_sito_porta_a_microsoft_forms(tmp_path):
 
 
 def test_l_informativa_e_in_vigore_dal_giorno_dell_accensione():
-    attese = {"it": "6 novembre 2026", "en": "6 November 2026", "fr": "6 novembre 2026", "de": "6. November 2026",
-              "es": "6 de noviembre de 2026", "tr": "6 Kasım 2026"}
+    # versione del 1° dicembre 2026 (xei-model-docs 004b3fd): richieste di sviluppo, «Dai forma alla tua idea»
+    attese = {"it": "In vigore dal 1° dicembre 2026", "en": "Effective from 1 December 2026",
+              "fr": "En vigueur à partir du 1er décembre 2026", "de": "Gültig ab 1. Dezember 2026",
+              "es": "Vigente desde el 1 de diciembre de 2026", "tr": "1 Aralık 2026'dan itibaren geçerlidir"}
     for lingua, data in attese.items():
         assert data in (build.CARTELLA_SITO / "content" / lingua / "pagine" / "privacy.md").read_text(encoding="utf-8")
 

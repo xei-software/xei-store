@@ -8,9 +8,9 @@ stato: approvato
 # Privacy policy
 
 Information pursuant to Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR) for visitors to this
-website and for those who request the free trial of a XEI application.
+website for those who request the free trial of a XEI application and for those who send a development request.
 
-Effective from 6 November 2026.
+Effective from 1 December 2026.
 
 ## Data controller
 
@@ -59,10 +59,30 @@ XEI S.r.l. in the security of the service (Article 6(1)(f) GDPR). The data are n
 For customers, for the duration of the relationship and then for the periods required by civil and tax
 law.
 
+## Development requests («Shape your idea»)
+
+With the «Shape your idea» form you describe an application you would like to have built and you
+can attach files. The form sends XEI S.r.l. an email with the request and the attachments, from a
+mailbox used only for this purpose. The form service does not store the request: to limit abuse it
+only counts the requests of the day, using fingerprints (hashes) and never the data in clear.
+
+**Data processed**: first and last name, company, email address, phone number if given,
+description of the idea and attached files, with the data they contain. Do not attach personal data
+of third parties that the request does not need.
+
+**Purposes**: assessing the request and contacting the person who sent it.
+
+**Legal basis**: pre-contractual measures taken at the request of the data subject (Article 6(1)(b)
+GDPR).
+
+**Retention**: the copy in the mailbox that receives the form is deleted after 30 days; the request
+and the attachments are kept for 12 months in the email of XEI S.r.l., or less if their deletion is
+requested earlier.
+
 ## Who receives the data
 
 The data are processed by authorized staff of XEI S.r.l. and by the providers of the email,
-automatic code issuing and sending (Microsoft) and hosting (GitHub) services, appointed as data processors. They
+automatic code issuing and sending and development request form (Microsoft, in the European Union) and hosting (GitHub) services, appointed as data processors. They
 are not sold or disclosed and are not used for advertising.
 
 ## Rights of the data subject

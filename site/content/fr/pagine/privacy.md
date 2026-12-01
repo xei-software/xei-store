@@ -8,9 +8,9 @@ stato: approvato
 # Politique de confidentialité
 
 Information au sens des articles 13 et 14 du Règlement (UE) 2016/679 (RGPD) pour les visiteurs de ce
-site et pour les personnes qui demandent l'essai gratuit d'une application XEI.
+site pour les personnes qui demandent l'essai gratuit d'une application XEI et pour celles qui envoient une demande de développement.
 
-En vigueur à partir du 6 novembre 2026.
+En vigueur à partir du 1er décembre 2026.
 
 ## Responsable du traitement
 
@@ -61,10 +61,31 @@ sans elles, l'essai ne peut pas être activé.
 licence. Pour les clients, pendant la durée de la relation puis pendant les délais prévus par les
 règles civiles et fiscales.
 
+## Demandes de développement (« Donnez forme à votre idée »)
+
+Avec le formulaire « Donnez forme à votre idée », vous décrivez une application que vous souhaitez
+faire réaliser et vous pouvez joindre des fichiers. Le formulaire envoie à XEI S.r.l. un e-mail avec
+la demande et les pièces jointes, depuis une boîte utilisée uniquement à cet effet. Le service du
+formulaire ne conserve pas la demande : pour limiter les abus, il compte seulement les demandes du
+jour, avec des empreintes (hash) et jamais avec les données en clair.
+
+**Données traitées** : nom et prénom, société, adresse e-mail, téléphone s'il est indiqué,
+description de l'idée et fichiers joints, avec les données qu'ils contiennent. Ne joignez pas de
+données personnelles de tiers dont la demande n'a pas besoin.
+
+**Finalités** : évaluer la demande et recontacter la personne qui l'a envoyée.
+
+**Base juridique** : mesures précontractuelles prises à la demande de la personne concernée
+(article 6, paragraphe 1, point b du RGPD).
+
+**Conservation** : la copie dans la boîte qui reçoit le formulaire est supprimée après 30 jours ; la
+demande et les pièces jointes sont conservées 12 mois dans la messagerie de XEI S.r.l., ou moins si
+leur suppression est demandée avant.
+
 ## Destinataires des données
 
 Les données sont traitées par le personnel autorisé de XEI S.r.l. et par les fournisseurs des services
-de messagerie, de délivrance et d'envoi automatique des codes (Microsoft) et d'hébergement (GitHub), désignés comme sous-traitants. Elles ne sont ni vendues ni diffusées et ne sont pas
+de messagerie, de délivrance et d'envoi automatique des codes et du formulaire des demandes de développement (Microsoft, dans l'Union européenne) et d'hébergement (GitHub), désignés comme sous-traitants. Elles ne sont ni vendues ni diffusées et ne sont pas
 utilisées pour de la publicité.
 
 ## Droits de la personne concernée
