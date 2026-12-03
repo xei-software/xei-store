@@ -224,6 +224,8 @@ body.pagina-scura {
 .anteprima-avviso a { color: #1a1300; }
 /* Anteprima: programma spento sul sito pubblico */
 .etichetta-spento { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 2px 10px; border-radius: 999px; background: #f2b705; color: #1a1300; font-size: 0.8rem; font-weight: 600; }
+/* la spunta della privacy del modulo, nascosta quando si accetta nella finestra delle condizioni */
+.modulo-prova label[hidden] { display: none; }
 
 /* «Dai forma alla tua idea» */
 .idea-riquadro { margin: 32px 0; border-top: 4px solid var(--azzurro); }
