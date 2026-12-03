@@ -127,7 +127,54 @@
     condizioni.querySelector('[value="annulla"]').addEventListener("click", function () { condizioni.close(); });
     continua.addEventListener("click", function () {
       condizioni.close();
+      if (scelto && scelto.tagName === "FORM") {
+        segnaAccettato(scelto, condizioni);
+        scelto.submit();
+        return;
+      }
+      // verso il modulo della prova: la pagina dell'applicazione sa che condizioni e privacy sono già accettate
+      if (scelto.getAttribute("data-azione") === "prova" && scelto.host === location.host && scelto.hash === "#prova") {
+        location.href = scelto.href.replace("#prova", "#prova-accettato");
+        return;
+      }
       esegui(scelto);
+    });
+    preparaModulo(condizioni, function (modulo) {
+      scelto = modulo;
+      spunte.forEach(function (spunta) { spunta.checked = false; });
+      aggiorna();
+      condizioni.showModal();
+    });
+  }
+
+  // Modulo della prova con le condizioni d'uso: la privacy si accetta nella finestra, non nel modulo.
+  function segnaAccettato(modulo, condizioni) {
+    modulo.querySelector('input[name="informativa"]').checked = true;
+    modulo.querySelector('input[name="condizioni"]').value = condizioni.getAttribute("data-versione") || "";
+    modulo.setAttribute("data-accettato", "si");
+  }
+
+  function preparaModulo(condizioni, apriFinestra) {
+    var modulo = document.getElementById("modulo-prova");
+    if (!modulo) {
+      return;
+    }
+    var spuntaModulo = modulo.querySelector(".informativa-modulo");
+    if (spuntaModulo) {
+      spuntaModulo.hidden = true;
+      spuntaModulo.querySelector("input").required = false;
+    }
+    if (location.hash === "#prova-accettato") {
+      segnaAccettato(modulo, condizioni);
+      history.replaceState(null, "", location.pathname + location.search + "#prova");
+      document.getElementById("prova").scrollIntoView();
+    }
+    // chi arriva al modulo senza la finestra (link diretto) la vede all'invio, dopo i controlli del modulo
+    modulo.addEventListener("submit", function (evento) {
+      if (modulo.getAttribute("data-accettato") !== "si") {
+        evento.preventDefault();
+        apriFinestra(modulo);
+      }
     });
   }
 })();
