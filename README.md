@@ -46,6 +46,9 @@ Disponibilità di un programma, in `site/addons.yml`:
 - `su_richiesta: true`: nessun pacchetto (niente `versione`, `file`, `sha256`, `tag_pubblico`, `xeicore`); al posto di
   «Scarica gratis» e «Acquista» un solo pulsante «Richiedi informazioni», email già compilata a `email_informazioni`
   (info@xeisrl.com, in `site/config.yml`). Niente prova automatica né Release. Servono comunque i due consensi.
+- `in_arrivo: true` (sempre con `su_richiesta: true`): programma non ancora pronto, presentato per la campagna
+  commerciale nello stesso elenco degli altri, con l'etichetta «In arrivo» in home, download e nella sua pagina
+  (richiesta di Enrico del 23/12/2026). Quando esce si tolgono le due righe e si aggiungono i dati del pacchetto.
 
 ## Comandi
 

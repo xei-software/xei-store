@@ -64,3 +64,47 @@
   dimensione: 863320
   sha256: eee5a37a5ddf15eb9f88a04caf4a9ce76fbc1ca0afb3efc7f7c12f9abd38f37d
   lingue_programma: [it, en, de, fr, es, tr]
+
+# Programmi «in arrivo» (richiesta di Enrico del 23/12/2026): non ancora pronti, presentati per la campagna
+# commerciale con l'etichetta «In arrivo» e il solo pulsante «Richiedi informazioni».
+
+- id: ai-assistant
+  pacchetto: XEI.AIAssistant
+  su_richiesta: true
+  in_arrivo: true
+  ok_coordinatore_xei: '2026-12-23'
+  ok_coordinatore_documentazione: '2026-12-23'
+
+- id: logistica
+  pacchetto: XEI.Logistica
+  tipo: app
+  framework: 0.8.29
+  su_richiesta: true
+  in_arrivo: true
+  ok_coordinatore_xei: '2026-12-23'
+  ok_coordinatore_documentazione: '2026-12-23'
+
+- id: risoflow
+  pacchetto: XEI.RisoFlow
+  su_richiesta: true
+  in_arrivo: true
+  ok_coordinatore_xei: '2026-12-23'
+  ok_coordinatore_documentazione: '2026-12-23'
+
+- id: bom-costing
+  pacchetto: XEI.BomCosting
+  tipo: app
+  framework: 0.8.7
+  su_richiesta: true
+  in_arrivo: true
+  ok_coordinatore_xei: '2026-12-23'
+  ok_coordinatore_documentazione: '2026-12-23'
+
+- id: modula-connector
+  pacchetto: XEI.ModulaConnector
+  tipo: app
+  framework: 0.8.7
+  su_richiesta: true
+  in_arrivo: true
+  ok_coordinatore_xei: '2026-12-23'
+  ok_coordinatore_documentazione: '2026-12-23'
