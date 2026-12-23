@@ -16,3 +16,7 @@ rate-updater:
 conto-lavoro:
   cartella: contolavoro
   immagini: [01_prodotti.png, 04_documenti.png, 18_trasf_massivo.png, 15_da_odp.png, 10_config_generale.png]
+
+ai-assistant:
+  cartella: aiassistant
+  immagini: [finestra-risposta.png, anteprima-bozza.png, anteprima-modifica.png, archivio-conoscenza.png, menu-chiedi-ai.png]

@@ -21,7 +21,7 @@
 {% for addon in addons %}
 <article class="scheda download" id="{{ addon.id }}">
   <div class="download-testo">
-    <h2>{{ addon.titolo }}{% if not addon.su_richiesta %} <span class="versione">{{ addon.versione }}</span>{% endif %}{% if addon.spento_sul_sito %} <span class="etichetta-spento">Spento sul sito pubblico</span>{% endif %}</h2>
+    <h2>{{ addon.titolo }}{% if not addon.su_richiesta %} <span class="versione">{{ addon.versione }}</span>{% endif %}{% if addon.in_arrivo %} <span class="etichetta-in-arrivo">{{ t.etichetta_in_arrivo }}</span>{% endif %}{% if addon.spento_sul_sito %} <span class="etichetta-spento">Spento sul sito pubblico</span>{% endif %}</h2>
     <p>{{ addon.sommario }}</p>
     {% if addon.su_richiesta %}
     {# su richiesta: nessun pacchetto da scaricare, solo una richiesta di informazioni a info@ #}
@@ -45,7 +45,7 @@
     </p>
     {% if addon.prova_dal_programma and not config.get("solo_richieste") %}<p class="nota">{{ t.prova_dal_programma }}</p>{% endif %}
     {% endif %}
-    {% if addon.app %}<p class="nota">{{ t.download_app_installazione | replace("{programma}", addon.pacchetto ~ ".exe") }}</p>{% endif %}
+    {% if addon.app and not addon.su_richiesta %}<p class="nota">{{ t.download_app_installazione | replace("{programma}", addon.pacchetto ~ ".exe") }}</p>{% endif %}
     {% if not addon.su_richiesta %}<p class="nota">{{ t.download_guida_inviata }}</p>{% endif %}
   </div>
   {% if addon.anteprime %}

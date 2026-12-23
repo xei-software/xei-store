@@ -79,8 +79,9 @@ def test_la_pagina_download_spiega_la_prova_dal_programma(tmp_path, monkeypatch)
     testo = html.unescape((tmp_path / "it" / "download.html").read_text(encoding="utf-8"))
     # la spiegazione compare solo per l'applicazione con XEICore 1.3.0
     assert testo.count(build.carica_testi("it")["prova_dal_programma"]) == 1
-    # tutte le applicazioni tengono il pulsante "Scarica gratis" (il pacchetto serve comunque)
-    assert testo.count('data-azione="prova"') == len(addons)
+    # tutte le applicazioni scaricabili tengono il pulsante "Scarica gratis" (quelle su richiesta non ne hanno)
+    scaricabili = [voce for voce in addons if voce.get("su_richiesta") is not True]
+    assert testo.count('data-azione="prova"') == len(scaricabili)
 
 
 def test_con_un_add_on_xeicore_130_sul_sito_il_modulo_deve_avere_il_codice():

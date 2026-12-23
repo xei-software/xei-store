@@ -186,6 +186,8 @@ def _prepara_addon(addon, lingua, config, url_base, anteprime):
         "app": addon.get("tipo") == "app",
         "pagina": f"{url_base}/{lingua}/addons/{addon['id']}.html",
         "su_richiesta": su_richiesta,
+        # non ancora pronto, presentato per la campagna commerciale: etichetta «In arrivo» (con «su_richiesta»)
+        "in_arrivo": addon.get("in_arrivo") is True,
         # solo nell'anteprima: il programma c'è ma sul sito pubblico è spento («attivo: false»)
         "spento_sul_sito": addon.get("spento_sul_sito", False),
         "url_download": None if su_richiesta else (f"https://github.com/{config['repository']}/releases/download/"

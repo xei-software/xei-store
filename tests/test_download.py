@@ -100,6 +100,8 @@ def test_con_la_domanda_richiesta_entrambi_i_pulsanti_usano_il_modulo():
 def test_ogni_applicazione_ha_da_una_a_sei_schermate_di_anteprima(sito):
     anteprime = yaml.safe_load((build.CARTELLA_SITO / "anteprime.yml").read_text(encoding="utf-8"))
     for addon in build.carica_addons():
+        if addon.get("in_arrivo") is True and addon["id"] not in anteprime:
+            continue  # non ancora pronto: le schermate arrivano col programma
         voce = anteprime[addon["id"]]
         assert 1 <= len(voce["immagini"]) <= 6, addon["id"]
         for immagine in voce["immagini"]:
@@ -115,6 +117,8 @@ def test_il_pannello_mostra_l_anteprima_che_apre_la_galleria(sito):
         assert '<dialog class="galleria"' in testo, lingua
         assert 'src="/static/js/sito.js"' in testo, lingua
         for addon in build.carica_addons():
+            if addon["id"] not in anteprime:
+                continue  # programma «in arrivo» ancora senza schermate (vedi sopra)
             voce = anteprime[addon["id"]]
             pannello = _pannello(testo, addon["id"])
             for immagine in voce["immagini"]:
