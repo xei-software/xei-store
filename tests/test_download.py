@@ -100,8 +100,8 @@ def test_con_la_domanda_richiesta_entrambi_i_pulsanti_usano_il_modulo():
 def test_ogni_applicazione_ha_da_una_a_sei_schermate_di_anteprima(sito):
     anteprime = yaml.safe_load((build.CARTELLA_SITO / "anteprime.yml").read_text(encoding="utf-8"))
     for addon in build.carica_addons():
-        if addon.get("in_arrivo") is True and addon["id"] not in anteprime:
-            continue  # non ancora pronto: le schermate arrivano col programma
+        if addon.get("su_richiesta") is True and addon["id"] not in anteprime:
+            continue  # su richiesta, non ancora pronto: le schermate arrivano col programma
         voce = anteprime[addon["id"]]
         assert 1 <= len(voce["immagini"]) <= 6, addon["id"]
         for immagine in voce["immagini"]:
