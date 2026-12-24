@@ -28,6 +28,9 @@ servizio_prove: "https://xei-prove-wx5wrugkh6kac.azurewebsites.net/api/richiesta
 # «Dai forma alla tua idea» (richiesta di Ivan del 30/11/2026): indirizzo del modulo nel servizio (POST /api/idea di
 # xei-trial-service). Quando c'è, il sito ha la pagina idea.html, il riquadro nella home e la voce nel menu.
 servizio_idee: "https://xei-prove-wx5wrugkh6kac.azurewebsites.net/api/idea"
+# Visite del sito, senza cookie (richiesta di Enrico del 24/12/2026): indirizzo POST /api/visita di xei-trial-service.
+# Vuoto = conteggio spento. Si accende solo insieme all'informativa nuova approvata dal Coordinatore Documentazione.
+servizio_visite: ""
 # Scelte della domanda «Richiesta» del modulo, identiche a quelle di Forms.
 richiesta_prova: Prova gratuita
 richiesta_acquisto: Acquisto

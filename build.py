@@ -317,7 +317,7 @@ def genera_sito(cartella_uscita, url_base=URL_BASE_PREDEFINITO, config=None, ant
     «interno»), senza il dominio dello store.
     """
     if anteprima:
-        config = {k: v for k, v in (config or carica_config()).items() if k != "manutenzione"}
+        config = {k: v for k, v in (config or carica_config()).items() if k not in ("manutenzione", "servizio_visite")}
         _genera_con_i_programmi_spenti(cartella_uscita, url_base, config)
         cartella_uscita = Path(cartella_uscita)
         (cartella_uscita / "CNAME").unlink()

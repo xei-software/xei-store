@@ -39,6 +39,10 @@ Manutenzione: con `manutenzione: {fino_al: aaaa-mm-gg}` in `site/config.yml` tut
 «Torna a trovarci il …» (6 lingue, stile del sito, link a xeisrl.com); ogni altro indirizzo mostra lo stesso messaggio
 (404). Resta `/prodotti-prova.json` per il servizio delle prove. Togliendo le righe il sito torna com'era.
 
+Visite senza cookie: con l'indirizzo di `POST /api/visita` in `servizio_visite` (`site/config.yml`) ogni pagina avvisa
+`xei-trial-service` che è stata aperta (`site/static/js/visite.js`). Vuoto = spento. Si accende solo insieme
+all'informativa sulla privacy aggiornata: un test lo controlla. L'anteprima interna non conta mai.
+
 Disponibilità di un programma, in `site/addons.yml`:
 
 - `attivo: false`: il programma sparisce da tutto il sito (pagine, link, manuali e loro immagini, elenco delle prove);

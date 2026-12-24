@@ -8,6 +8,8 @@
   <link rel="alternate" hreflang="{{ lingua }}" href="{{ url_base }}/{{ lingua }}/">
   {% endfor %}
   <link rel="stylesheet" href="{{ url_base }}/static/css/sito.css">
+  {# prima del rimando, che fa perdere la provenienza #}
+  {% if config.get("servizio_visite") %}<script src="{{ url_base }}/static/js/visite.js" data-servizio="{{ config.servizio_visite }}"></script>{% endif %}
   <script>
     // Apre il sito nella lingua del browser, se disponibile; altrimenti nella lingua predefinita.
     (function () {

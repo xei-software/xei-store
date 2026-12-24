@@ -42,5 +42,6 @@
       <a href="mailto:{{ config.email_informazioni }}">{{ t.piede_contatti }}: {{ config.email_informazioni }}</a>
     </div>
   </footer>
+  {% if config.get("servizio_visite") %}<script src="{{ url_base }}/static/js/visite.js" data-servizio="{{ config.servizio_visite }}" defer></script>{% endif %}
 </body>
 </html>
